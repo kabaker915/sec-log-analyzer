@@ -60,9 +60,11 @@ class Detector:
         findings += self._detect_payload(entries)
         findings += self._detect_scanner_ua(entries)
         findings += self._detect_directory_scan(entries)
+        findings += self._detect_slow_probe(entries)
         findings += self._detect_protocol_error_burst(entries)
         findings += self._detect_distributed_scan(entries)
         findings += self._detect_ssh_brute(entries)
+        findings += self._detect_ssh_scan(entries)
 
         findings.sort(
             key=lambda f: (
@@ -92,9 +94,11 @@ class Detector:
         findings: list[Finding] = []
         findings += self._detect_scanner_ua(entries)
         findings += self._detect_directory_scan(entries)
+        findings += self._detect_slow_probe(entries)
         findings += self._detect_protocol_error_burst(entries)
         findings += self._detect_distributed_scan(entries)
         findings += self._detect_ssh_brute(entries)
+        findings += self._detect_ssh_scan(entries)
 
         findings.sort(
             key=lambda f: (
@@ -283,6 +287,83 @@ class Detector:
                     reason=(
                         f"{window} 秒内产生 {count} 次 404，涉及 {distinct} 个不同路径"
                         f"（判定档位：{profile}），符合目录爆破特征"
+                    ),
+                )
+            )
+        return findings
+
+    # ------------------------------------------------------------------
+    # 3b. 慢速 Web 探测：401/403/404 长窗口（2026-11-29 补）
+    # ------------------------------------------------------------------
+    def _detect_slow_probe(self, entries: list[LogEntry]) -> list[Finding]:
+        """抓"慢"且"被拦"的路径探测。
+
+        这条规则是拿 11-28 的真实日志倒逼出来的：195.178.110.159 在 32 分钟里
+        发了 79 个请求，58 个 403、19 个 404，路径从 /.git/config 猜到
+        /wp-config.php.old。而"目录扫描"规则一条都没报，原因有两个，且都不是 bug：
+
+        a) 时间维度：原窗口 60 秒。慢速扫描每分钟只发两三个，窗口里永远凑不够 8 次。
+        b) 状态码维度：原规则只看 404。被 WAF 挡住时返回的是 403，
+           相当于攻击者的成功信号被排除在统计之外。
+
+        所以这里把 401/403/404 合并、窗口拉到 30 分钟，并要求"路径分散"——
+        页面真的坏了只会反复 404 同一个路径，不会在半小时里换 8 个不同路径。
+        """
+        findings: list[Finding] = []
+        probes: dict[str, list[LogEntry]] = defaultdict(list)
+
+        for entry in entries:
+            if (
+                entry.source == "access"
+                and entry.status in self.config.slow_probe_statuses
+                and entry.ts is not None
+            ):
+                probes[entry.ip].append(entry)
+
+        for ip, items in probes.items():
+            items.sort(key=lambda e: e.ts)
+            if self.config.whitelist_crawler_ua and self._looks_like_crawler(items):
+                continue
+
+            # 这里不用 _first_window_hit：它只返回 (次数, 不同值, 末端事件)，
+            # 拿到末端事件再回头筛窗口会把"命中窗口之后的请求"也算进来，
+            # 出现过 count=15 但 404 统计成 21 的口径错误。直接在本地走双指针，
+            # 命中时连窗口切片一起拿到，统计口径才不会飘。
+            window_items: list[LogEntry] = []
+            left = 0
+            for right, cur in enumerate(items):
+                while (cur.ts - items[left].ts).total_seconds() > self.config.slow_probe_window:
+                    left += 1
+                span = items[left : right + 1]
+                if len(span) < self.config.slow_probe_min_errors:
+                    continue
+                if len({e.path for e in span}) < self.config.slow_probe_min_paths:
+                    continue
+                window_items = span
+                break
+
+            if not window_items:
+                continue
+
+            count = len(window_items)
+            distinct = len({e.path for e in window_items})
+            latest = window_items[-1]
+            n401 = sum(1 for e in window_items if e.status == 401)
+            n403 = sum(1 for e in window_items if e.status == 403)
+            n404 = sum(1 for e in window_items if e.status == 404)
+
+            findings.append(
+                Finding(
+                    category="慢速目录探测",
+                    severity=Severity.MEDIUM,
+                    ip=ip,
+                    entry=latest,
+                    rule_names=["behav_slow_probe"],
+                    score=count,
+                    reason=(
+                        f"{self.config.slow_probe_window // 60} 分钟内 {count} 次 4xx"
+                        f"（401×{n401} / 403×{n403} / 404×{n404}），涉及 {distinct} 个不同路径，"
+                        "符合被拦截后的慢速路径探测"
                     ),
                 )
             )
@@ -621,4 +702,102 @@ class Detector:
                     ),
                 )
             )
+        return findings
+
+    # ------------------------------------------------------------------
+    # 6b. SSH 前置扫描：还没走到认证就断开的握手失败（2026-11-29 补）
+    # ------------------------------------------------------------------
+    def _detect_ssh_scan(self, entries: list[LogEntry]) -> list[Finding]:
+        """抓"只敲门不进屋"的 SSH 探测，与"爆破"分开建模。
+
+        真实数据（11-27 ~ 11-29 的 auth.log，4938 行）：
+            失败密码  0 条
+            kex_exchange_identification / banner exchange / Connection closed  4000+ 条
+        原因很直接：这台机器只开了密钥登录，扫描器连认证阶段都进不去。
+        于是"爆破"规则（要求 failed 事件）一条都不触发 —— 不是漏写，是模型不对：
+        爆破回答"有人在试密码"，探测回答"有人在找门"。
+
+        判两档：
+        a) 单 IP 高频：300 秒内 20 次握手失败 —— 主动扫描器/压测。
+        b) 分布式：1 小时内 20 个不同来源 IP —— 互联网背景噪声级别的持续探测。
+           这一档只出一条汇总，否则 60 个 IP 就是 60 条告警，直接把人淹了。
+        """
+        findings: list[Finding] = []
+        probes = [
+            e
+            for e in entries
+            if e.source == "auth"
+            and e.ts is not None
+            and (
+                e.message.startswith("disconnect")
+                or "kex_exchange_identification" in e.message
+                or "banner exchange" in e.message
+            )
+        ]
+        if not probes:
+            return findings
+
+        probes.sort(key=lambda e: e.ts)
+
+        by_ip: dict[str, list[LogEntry]] = defaultdict(list)
+        for e in probes:
+            by_ip[e.ip].append(e)
+
+        for ip, items in by_ip.items():
+            hit = self._first_window_hit(
+                items,
+                window_seconds=self.config.ssh_scan_window,
+                threshold=self.config.ssh_scan_threshold,
+                distinct_field=lambda e: e.ip,
+                distinct_threshold=1,
+            )
+            if hit is None:
+                continue
+            count, _, latest = hit
+            findings.append(
+                Finding(
+                    category="SSH探测",
+                    severity=Severity.MEDIUM,
+                    ip=ip,
+                    entry=latest,
+                    rule_names=["behav_ssh_probe"],
+                    score=count,
+                    reason=(
+                        f"{self.config.ssh_scan_window} 秒内 {count} 次 SSH 握手失败"
+                        "（未进入认证阶段），属于端口存活/服务探测"
+                    ),
+                )
+            )
+
+        # 分布式：滑动窗口统计"来源 IP 种类数"
+        window = self.config.ssh_scan_ip_window
+        left = 0
+        counter: Counter = Counter()
+        for right, cur in enumerate(probes):
+            counter[cur.ip] += 1
+            while (cur.ts - probes[left].ts).total_seconds() > window:
+                old = probes[left].ip
+                counter[old] -= 1
+                if counter[old] <= 0:
+                    del counter[old]
+                left += 1
+            if len(counter) >= self.config.ssh_scan_min_ips:
+                top_ip, top_n = counter.most_common(1)[0]
+                findings.append(
+                    Finding(
+                        category="SSH探测",
+                        severity=Severity.MEDIUM,
+                        ip=top_ip,
+                        entry=cur,
+                        rule_names=["behav_ssh_probe_distributed"],
+                        score=len(counter),
+                        reason=(
+                            f"{window // 60} 分钟内 {len(counter)} 个不同来源 IP "
+                            f"对 SSH 发起握手探测（最活跃的 {top_ip} 发了 {top_n} 次），"
+                            "属于分布式端口扫描"
+                        ),
+                    )
+                )
+                break
+
         return findings
