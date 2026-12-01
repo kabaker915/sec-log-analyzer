@@ -136,3 +136,42 @@ limit_conn perconn 20;
 ```
 
 回滚：`/root/nginx-backup-<时间戳>` 里是改动前的完整配置。
+
+---
+
+## 入口限速（2026-12-01）
+
+背景：11-30 有单个 IP 在 100 分钟内发了 10013 次请求，虽然全部被现有的 deny 规则挡成
+403/404，但照样占满并发和带宽。**内容规则挡的是"能不能拿到"，限速挡的是"能发多少"。**
+
+用 `deploy/add-ratelimit.sh` 落地，脚本做四件事：备份 `/etc/nginx` → 写限速区 →
+把 `limit_req` 插到站点 `server_name` 之后 → `nginx -t`，失败自动按文件回滚。
+**脚本不执行 reload**，校验通过后单独 `systemctl reload nginx`。
+
+配置口径：
+
+```nginx
+limit_req_zone $binary_remote_addr zone=perip:10m rate=10r/s;
+limit_conn_zone $binary_remote_addr zone=perconn:10m;
+limit_req_status 429;
+limit_conn_status 429;
+
+# server 块内
+limit_req zone=perip burst=20 nodelay;
+limit_conn perconn 20;
+```
+
+为什么是 10r/s + burst 20：正常访问一次页面是 1 个 HTML + 几个静态资源，瞬时不会超过 20；
+扫描器是每秒几十上百，第一秒就会被切到 429。`nodelay` 是故意的——排队会把正常用户一起拖慢。
+
+验收（在服务器上执行）：
+
+```
+单次请求            200
+60 次连发           24 个 200 + 36 个 429
+静置 6 秒后首页      200（桶已回填）
+.env / x.zip        403（原有的 deny 规则仍然生效）
+外网访问            200
+```
+
+回滚：`/root/nginx-backup-<时间戳>` 里是改动前的完整配置。
