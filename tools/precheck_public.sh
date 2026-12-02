@@ -1,46 +1,74 @@
 #!/usr/bin/env bash
-# 上传前的脱敏校验。
+# 上传前的脱敏校验（通用版）
 #
-# 为什么单独写一个脚本：靠肉眼看两遍是最不可靠的做法。
-# 之前就发生过一次——排查换行符时用错命令，得出一堆假结论；
-# 而这次要防的是"真实 IP 进了公开仓库"，出了事没法撤。
+# 用法：
+#   bash tools/precheck_public.sh public/            # 扫目录
+#   bash tools/precheck_public.sh public/ samples/   # 扫多个目录
+#
+# 为什么要有这个脚本：靠肉眼看是最不可靠的做法。
+# 这份脚本要防的事只有一件——**真实 IP 进了公开仓库**。推上去就撤不回来了，
+# 而且 GitHub 的历史会被各种镜像抓走。
+#
+# 【2026-12-02 重写】旧版把检查项和文件名硬编码成 ENGINEERING.md / journey.md，
+# 只查 8 个写死的攻击者 IP。换一批日志就完全不适用，等于没有检查。
+# 新版：把「真实 IP」当参数传，并用一条通用规则兜底——**除文档网段外不允许出现任何公网 IP**。
+# 这条兜底才是真正管用的，因为它不依赖我事先想到哪些 IP。
 set -u
-cd /e/sec-log-analyzer
+
+TARGETS=("$@")
+[ ${#TARGETS[@]} -eq 0 ] && TARGETS=("public")
 
 FAIL=0
 
-check() {
-  local label="$1"; shift
-  local hits
-  hits=$("$@" 2>/dev/null)
-  if [ -n "$hits" ]; then
+# 我方标识。换服务器或换宽带后要改这里。
+REAL_MARKERS=(
+  "8\\.138\\.184\\.167"     # 云服务器公网 IP
+  "218\\.12\\."             # 家宽出口（动态，按段查）
+  "iZ[0-9a-zA-Z]\\{8,\\}"   # 云实例主机名 = 实例 ID
+  "pbkdf2_sha256\\$"        # 控制台口令哈希
+  "CONSOLE_SECRET_KEY="     # 会话密钥
+  "PRIVATE KEY-----"        # 任何私钥
+)
+
+# 允许出现的地址：文档网段（RFC 5737）+ 结构性地址 + 私有段。
+# RFC 5737 的三个网段专供示例，不会指向真实主机，脱敏后就应该只剩这些。
+ALLOWED='^(192\.0\.2|198\.51\.100|203\.0\.113|127\.0\.0\.1|0\.0\.0\.0|255\.255\.255\.255|10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.|100\.(6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7])\.|169\.254\.)'
+
+hit() {  # hit <label> <pattern>
+  local label="$1" pat="$2" found
+  found=$(grep -rEn -- "$pat" "${TARGETS[@]}" 2>/dev/null | head -5)
+  if [ -n "$found" ]; then
     echo "  ✗ $label"
-    echo "$hits" | head -5 | sed 's/^/      /'
+    echo "$found" | sed 's/^/      /' | cut -c1-160
     FAIL=1
   else
     echo "  ✓ $label"
   fi
 }
 
-echo "=== 服务器与个人标识 ==="
-check "真实服务器 IP" grep -rn "8\.138\.184\.167" ENGINEERING.md /e/_blog/journey.md
-check "家宽出口 IP"   grep -rn "218\.12\.18\.120" ENGINEERING.md /e/_blog/journey.md
-check "云实例主机名"   grep -rn "iZ7xv9vv" ENGINEERING.md /e/_blog/journey.md
-check "密码哈希"      grep -rn "pbkdf2_sha256\\$" ENGINEERING.md /e/_blog/journey.md
-check "会话密钥"      grep -rn "CONSOLE_SECRET_KEY=" ENGINEERING.md /e/_blog/journey.md
+echo "=== 扫描目标：${TARGETS[*]} ==="
+echo
+echo "--- 我方标识 ---"
+for m in "${REAL_MARKERS[@]}"; do hit "$m" "$m"; done
 
 echo
-echo "=== 攻击者 IP（可能牵连第三方肉鸡主人）==="
-for ip in "175.107.205.100" "66.132.195.90" "147.93.116.71" "167.94.146.56" \
-          "36.137.98.30" "36.212.21.211" "118.193.58.125" "85.11.167.204"; do
-  check "$ip" grep -rn -- "$ip" ENGINEERING.md /e/_blog/journey.md
-done
+echo "--- 兜底：数字兜底，任何非允许段落的公网 IP ---"
+# 提取所有 IPv4，逐行判一次。用 grep -o 而不是整行匹配，
+# 这样一行里混着多个地址时不会因为"行里有允许地址"就整行被放过。
+LEAK=$(grep -rhoE '([0-9]{1,3}\.){3}[0-9]{1,3}' "${TARGETS[@]}" 2>/dev/null \
+       | grep -vE "$ALLOWED" | grep -vE '^[0-9]{1,3}\.0\.0\.0$' | sort -u)
+if [ -n "$LEAK" ]; then
+  echo "  ✗ 发现未脱敏的公网 IP："
+  echo "$LEAK" | head -20 | sed 's/^/      /'
+  echo "      共 $(echo "$LEAK" | wc -l) 个"
+  FAIL=1
+else
+  echo "  ✓ 只剩文档网段与私有地址"
+fi
 
 echo
-echo "=== 是否只剩文档保留网段 ==="
-echo "  文档网段出现次数（应为正数，说明用了脱敏地址）:"
-echo "    203.0.113.x: $(grep -c '203\.0\.113\.' ENGINEERING.md /e/_blog/journey.md 2>/dev/null | awk -F: '{s+=$2} END{print s+0}')"
-echo "    198.51.100.x: $(grep -c '198\.51\.100\.' ENGINEERING.md /e/_blog/journey.md 2>/dev/null | awk -F: '{s+=$2} END{print s+0}')"
+echo "--- 明文凭据 ---"
+hit "password/passwd 等关键字" '(password|passwd|pwd)=[^ -]'
 
 echo
 if [ "$FAIL" -eq 0 ]; then
