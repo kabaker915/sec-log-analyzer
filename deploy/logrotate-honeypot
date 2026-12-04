@@ -1,0 +1,66 @@
+# 蜜罐日志轮转
+# 建立：2026-12-04
+#
+# 日志在 /opt/honeypot/logs/，是容器 hp2-web 的挂载点
+# （容器内看到的是 /var/log/nginx/）。
+#
+# ---------------------------------------------------------------- 三个关键决策
+#
+# 1) 为什么由宿主机轮转，而不是在容器里装 logrotate
+#    轮转的本质是 rename。容器里的 nginx 一直握着旧文件的 fd，
+#    rename 之后它照样往那个 inode 写，只是这个 inode 已经改名了。
+#    表现是：新的 access.log 一直是 0 字节，旧的 access.log-20261204 一直涨。
+#    看起来像"日志坏了"，其实是 fd 没跟着换。
+#    所以必须是「宿主机 rename + 让容器 reopen」两步。
+#
+# 2) 为什么用 postrotate 调 nginx -s reopen，而不是 copytruncate
+#    copytruncate 的做法是「复制一份，再把原文件清零」，
+#    复制和清零之间有一个时间窗，这期间写进来的日志直接丢。
+#    对普通业务日志丢几条无所谓，对蜜罐来说丢的是攻击证据。
+#    reopen 没有这个窗口：nginx 收到信号后主动关旧 fd、开新文件。
+#
+# 3) 为什么 rotate 30
+#    蜜罐日志是取证材料，但体积极小（12-01 到 12-04 四天共 335KB）。
+#    留 30 天成本可以忽略，留少了以后复盘就没料了。
+#
+# ---------------------------------------------------------------- 验收方法
+#   logrotate -d /etc/logrotate.d/honeypot        # 先 dry-run 看动作
+#   logrotate -f /etc/logrotate.d/honeypot        # 强制跑一次
+#   curl -s -o /dev/null http://127.0.0.1/        # 制造一次访问
+#   wc -l /opt/honeypot/logs/access.log           # 新文件应该有 1 行
+#
+#   如果新文件一直是 0 行，说明 reopen 没生效，查：
+#     docker exec hp2-web nginx -s reopen
+
+/opt/honeypot/logs/*.log {
+    daily
+    rotate 30
+    missingok
+    notifempty
+    compress
+    delaycompress
+    dateext
+    dateformat -%Y%m%d
+    # 【2026-12-04 实测修正】这里必须写 101，不能写 root。
+    #
+    # 实测发现：轮转后新文件的属主是 UID 101，不是 root。
+    # 原因是 postrotate 先跑，容器里的 nginx（uid 101）发现原路径已被 rename，
+    # 就用 O_CREAT 自己把文件建出来了，logrotate 的 create 再执行时发现文件已存在，跳过。
+    # 也就是说 create 这一行在正常流程里根本没生效，一直在靠 nginx 兜底。
+    #
+    # 那为什么还要写？因为顺序不保证。如果哪天 create 抢先执行，
+    # 就会建出一个 root:root 0644 的文件，而 nginx 是 uid 101——
+    # 写不进去，日志当场断流，而且唯一线索是 error.log 里一行 permission denied。
+    #
+    # 所以把属主对齐到 101：谁先创建，结果都一样。
+    # 101 是 nginx:1.27-alpine 镜像里 nginx 用户的固定 UID，也是宿主机上
+    # 显示为 systemd-network 的那个账号（ls 看到的名字是宿主机 /etc/passwd 的解释，不影响）。
+    create 0644 101 101
+    sharedscripts
+    postrotate
+        # 容器名写死是有意的。这是蜜罐专用配置，
+        # 换成变量会让"改了 compose 忘了改这里"变成静默失败。
+        # || true 是必须的：容器停着的时候 logrotate 不该因此报错退出。
+        docker exec hp2-web nginx -s reopen >/dev/null 2>&1 || true
+    endscript
+}
