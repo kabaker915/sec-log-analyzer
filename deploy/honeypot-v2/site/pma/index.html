@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>phpMyAdmin</title>
+<style>
+body{font-family:Verdana,Arial,sans-serif;margin:0;background:#f5f5f5;color:#333}
+#login{max-width:420px;margin:70px auto;background:#fff;border:1px solid #d0d0d0;
+  box-shadow:0 2px 6px rgba(0,0,0,.08)}
+#hdr{background:#f8f8f8;border-bottom:1px solid #ddd;padding:12px 18px}
+#hdr b{font-size:18px;color:#235a81;letter-spacing:.5px}
+#hdr em{font-style:normal;color:#888;font-size:11px;margin-left:8px}
+#body{padding:22px 26px 26px}
+label{display:block;font-size:12px;color:#555;margin:12px 0 4px}
+input[type=text],input[type=password]{width:100%;height:30px;border:1px solid #bbb;
+  border-radius:3px;padding:0 8px;font-size:13px}
+input:focus{border-color:#5b9bd5;outline:none}
+select{width:100%;height:30px;border:1px solid #bbb;border-radius:3px;font-size:13px}
+button{margin-top:18px;width:100%;height:34px;background:#2f6b96;color:#fff;border:0;
+  border-radius:3px;font-size:14px;cursor:pointer}
+button:hover{background:#25577a}
+.msg{background:#fcf3cd;border:1px solid #e6d27a;color:#7a6512;font-size:12px;
+  padding:8px 10px;margin-bottom:10px;display:none}
+#foot{text-align:center;font-size:11px;color:#999;padding:10px;border-top:1px solid #eee}
+</style>
+</head>
+<body>
+<div id="login">
+  <div id="hdr"><b>phpMyAdmin</b><em>5.2.1</em></div>
+  <div id="body">
+    <div class="msg" id="msg">#1045 - Access denied for user</div>
+    <form method="post" action="/index.php">
+      <input type="hidden" name="token" value="e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855">
+      <input type="hidden" name="set_session" value="a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6">
+      <label>服务器</label>
+      <select name="pma_servername"><option>127.0.0.1</option></select>
+      <label>用户名</label>
+      <input type="text" name="pma_username" autocomplete="username" autofocus>
+      <label>密码</label>
+      <input type="password" name="pma_password" autocomplete="current-password">
+      <label>语言</label>
+      <select name="lang"><option value="zh_CN" selected>中文 - Chinese simplified</option></select>
+      <button type="submit" name="login">登录</button>
+    </form>
+  </div>
+  <div id="foot">phpMyAdmin · MySQL 8.0.32 · utf8mb4_general_ci</div>
+</div>
+<script>
+if (location.search.indexOf('err=1') > -1) document.getElementById('msg').style.display = 'block';
+</script>
+</body>
+</html>

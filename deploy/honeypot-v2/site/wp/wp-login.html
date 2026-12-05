@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>登录 &lsaquo; 恒信机电 &#8212; WordPress</title>
+<style>
+body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f0f0f1;
+  margin:0;padding-top:8%}
+#login{width:320px;margin:0 auto}
+#logo{text-align:center;margin-bottom:24px}
+#logo .w{display:inline-block;font-size:52px;color:#1d2327;font-weight:700;
+  font-style:italic;letter-spacing:-2px}
+form{background:#fff;border:1px solid #c3c4c7;box-shadow:0 1px 3px rgba(0,0,0,.04);
+  padding:26px 24px;border-radius:4px}
+label{display:block;font-size:14px;color:#1d2327;margin-bottom:5px}
+input[type=text],input[type=password]{width:100%;height:36px;border:1px solid #8c8f94;
+  border-radius:4px;padding:0 9px;font-size:14px;box-sizing:border-box;margin-bottom:16px}
+input:focus{border-color:#2271b1;box-shadow:0 0 0 1px #2271b1;outline:none}
+.row{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#50575e}
+button{background:#2271b1;border:0;color:#fff;border-radius:3px;padding:0;
+  width:74px;height:32px;font-size:13px;cursor:pointer;margin-top:14px}
+button:hover{background:#135e96}
+.msg{background:#fcf9e8;border-left:4px solid #dba617;color:#3c434a;font-size:13px;
+  padding:11px;margin-bottom:18px;display:none}
+.back{text-align:center;font-size:13px;margin-top:18px;color:#50575e}
+.back a{color:#50575e;text-decoration:none}
+</style>
+</head>
+<body>
+<div id="login">
+  <div id="logo"><span class="w">W</span></div>
+  <div class="msg" id="msg">错误：<strong>admin</strong> 的密码不正确。请重试。</div>
+  <form method="post" action="/wp-login.php" name="loginform">
+    <label for="user_login">用户名或电子邮件地址</label>
+    <input type="text" name="log" id="user_login" autocapitalize="off" autocorrect="off" autofocus>
+    <label for="user_pass">密码</label>
+    <input type="password" name="pwd" id="user_pass">
+    <input type="hidden" name="redirect_to" value="/wp-admin/">
+    <input type="hidden" name="testcookie" value="1">
+    <div class="row">
+      <label style="margin:0;font-size:13px"><input type="checkbox" name="rememberme" value="forever"> 记住我</label>
+      <button type="submit" name="wp-submit">登录</button>
+    </div>
+  </form>
+  <div class="back"><a href="/">&larr; 返回 恒信机电</a></div>
+</div>
+<script>
+if (location.search.indexOf('err=1') > -1) document.getElementById('msg').style.display = 'block';
+</script>
+</body>
+</html>

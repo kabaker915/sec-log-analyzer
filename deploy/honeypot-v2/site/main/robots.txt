@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /backup/
+Disallow: /config/
+Disallow: /tmp/
+Allow: /
+
+# 说明：真实站点的 robots.txt 常常就是引导扫描器去 /admin 和 /backup 的那个东西
+# 这里保留它，因为「被引导」是蜜罐要观察的行为之一

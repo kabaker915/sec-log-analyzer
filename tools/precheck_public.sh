@@ -72,7 +72,17 @@ fi
 
 echo
 echo "--- 明文凭据 ---"
-hit "password/passwd 等关键字" '(password|passwd|pwd)=[^ -]'
+# 变量引用不算凭据：DB_PASSWORD=${VAR} 是模板写法，值在运行时才填进去，
+# 源码里没有泄露任何东西。部署脚本生成假配置时就是这种写法。
+CRED=$(grep -rEn -- '(password|passwd|pwd)=[^ -]' "${TARGETS[@]}" 2>/dev/null \
+       | grep -v '=\${' | head -5)
+if [ -n "$CRED" ]; then
+  echo "  ✗ password/passwd 等关键字"
+  echo "$CRED" | sed 's/^/      /' | cut -c1-160
+  FAIL=1
+else
+  echo "  ✓ password/passwd 等关键字"
+fi
 
 echo
 if [ "$FAIL" -eq 0 ]; then

@@ -1,0 +1,134 @@
+# 蜜罐 v2 · 高仿真资产 + 双引擎原生日志
+#
+# 设计原则（先读）：
+#   1. 日志只出 combined 格式 —— sec_log_analyzer/parser.py 只认这个，
+#      上一版用 JSON，导致必须另写 stats.py 才能看，双引擎完全用不上。
+#   2. 全部容器只读挂载、非 root、不出公网反向连接。
+#   3. 蜜罐只记录，不反制、不回连攻击者 —— 这是法律红线，不是设计选择。
+#
+# 【2026-12-01 收敛变更】
+#   公网只留 80。8080/8081/8082/6379 全部改绑 127.0.0.1，本地能验、公网够不着。
+#   理由：端口越多攻击面越大，而 Jenkins/pma/WordPress 的扫描量在 80 上一样能收到。
+#   权限从「no-new-privileges」进一步压到「cap_drop ALL + 按需加回」。
+
+services:
+  # ---------------------------------------------------------------------------
+  # nginx：唯一 HTTP 入口，4 个服务面共用一个容器
+  #   80   主站（企业站 + admin + .env/.git 诱饵）  ← 唯一公网可达
+  #   8080 假 Jenkins        ← 仅 127.0.0.1:18080，本机验证用
+  #   8081 假 phpMyAdmin     ← 仅 127.0.0.1:18081
+  #   8082 假 WordPress      ← 仅 127.0.0.1:18082
+  # 为什么用一个容器多个 listen，而不是四个容器：
+  #   日志写同一个 access.log，按 $server_port 区分来源，分析时不用合并多份文件。
+  # ---------------------------------------------------------------------------
+  web:
+    image: nginx:1.27-alpine
+    container_name: hp2-web
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "127.0.0.1:18080:8080"
+      - "127.0.0.1:18081:8081"
+      - "127.0.0.1:18082:8082"
+    environment:
+      # 容器默认 UTC，日志时间会比 CST 差 8 小时。
+      # 和分析器、auth.log 混在一起时时间戳错位，日报的「今日」边界也会算错。
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./logs:/var/log/nginx
+      # 时区文件只读挂入，与宿主机对齐
+      - /etc/localtime:/etc/localtime:ro
+    # 根文件系统只读：即使 nginx 被拿下，也写不进任何持久化后门
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+    # 能力集收敛到 nginx 启动所需的最小集：
+    #   NET_BIND_SERVICE 绑 80（特权端口）
+    #   CHOWN/SETGID/SETUID worker 降权到 nginx 用户
+    #   DAC_OVERRIDE 读写只读层外的挂载点
+    # 其余全部丢弃。CAP_SYS_ADMIN / CAP_NET_ADMIN 一个都不给，
+    # 这是容器逃逸最常见的前置条件。
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+      - CHOWN
+      - SETGID
+      - SETUID
+      - DAC_OVERRIDE
+    security_opt:
+      - no-new-privileges:true
+    # fork 炸弹和连接耗尽的上限
+    pids_limit: 256
+    mem_limit: 256m
+    ulimits:
+      nofile:
+        soft: 4096
+        hard: 8192
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ---------------------------------------------------------------------------
+  # 假 Redis：只吃 RESP 协议、把命令写日志、永不给数据
+  # 为什么值得开：6379 未授权的扫描量在所有端口里排前列，
+  # 而且它不产生 HTTP 日志——正好补上双引擎覆盖不到的盲区。
+  # 现在只绑 127.0.0.1:16379；要让公网扫到就把注释那行换回来（不建议）。
+  # ---------------------------------------------------------------------------
+  redis:
+    image: python:3.12-alpine
+    container_name: hp2-redis
+    restart: unless-stopped
+    command: ["python", "/app/redis_fake.py", "--port", "6379"]
+    ports:
+      - "127.0.0.1:16379:6379"
+      # - "6379:6379"   # 想收 Redis 扫描再开，开了就多一个公网攻击面
+    volumes:
+      - ./services:/app:ro
+      - ./logs:/var/log/honeypot
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 128m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # ---------------------------------------------------------------------------
+  # 可选：Cowrie SSH 蜜罐
+  # 默认注释掉，原因：
+  #   1. 你的服务器 22 端口自己要 SSH 登录，Cowrie 只能占 2222，
+  #      但 2222 的扫描量远小于 22，投入产出比一般；
+  #   2. 镜像约 300MB，2核4G 的机器跑起来没意义地吃内存。
+  # 真要开：取消注释，安全组放行 2222，然后把 cowrie2authlog.py 挂进 cron。
+  # ---------------------------------------------------------------------------
+  # cowrie:
+  #   image: cowrie/cowrie:latest
+  #   container_name: hp2-cowrie
+  #   restart: unless-stopped
+  #   ports:
+  #     - "2222:2222"
+  #   volumes:
+  #     - ./cowrie/log:/cowrie/cowrie-git/var/log/cowrie
+  #     - ./cowrie/etc:/cowrie/cowrie-git/etc
+  #   cap_drop:
+  #     - ALL
+  #   security_opt:
+  #     - no-new-privileges:true
+
+networks:
+  default:
+    name: hp2-net
