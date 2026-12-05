@@ -57,7 +57,21 @@ IPV4 = re.compile(
 
 # 版本号上下文：出现在这些词后面的四段数字，一律不当作 IP。
 # 这是第二道防线——正则看着对，但它不可能理解语义。
+#
+# 【2026-12-05 修复】加了 (?<![-\w]) 前置断言。
+# 原来 Version 这个词无脑匹配，而 SSH 爆破日志里有这样一种行：
+#     Disconnected from invalid user Sec-WebSocket-Version 119.45.211.115 port 52940
+# 用户名是 Sec-WebSocket-Version，结尾的 Version 被判成版本字段，
+# 后面那个真实地址就被"保护"住、跳过脱敏了。
+#
+# 这不是巧合能躲过的问题：攻击者只要在用户名前面拼上 Version ，
+# 他的 IP 就能逃过脱敏被写进公开日志。所以必须收紧。
+#
+# Sec-WebSocket-Version 里的 Version 前面是连字符，属于 HTTP 头名的一部分，
+# 不是版本字段；真正的版本字段前面是空格、括号、斜杠或行首。
+# 用 (?<![-\w]) 把「前面是连字符或字母数字」的情况排除掉。
 VERSION_CONTEXT = re.compile(
+    r"(?<![-\w])"
     r"(?:Chrome|Chromium|Firefox|Safari|Edg|OPR|Version|rv|MSIE|Trident|"
     r"AppleWebKit|Gecko|python|curl|Wget|sqlmap|nmap|gobuster|nikto)"
     r"/?\s*$"
