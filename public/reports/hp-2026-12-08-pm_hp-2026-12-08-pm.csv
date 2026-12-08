@@ -1,0 +1,16 @@
+﻿时间,源IP,攻击类型,等级,评分,命中规则,判定依据,原始日志,AI研判
+
+2026-12-08 14:48:34,203.0.113.245,敏感文件探测,中,10,sens_env|sens_vcs,配置/凭据文件，命中即高价值（sens_env）。归一化后的载荷：/.env（同类共 3 次，涉及 3 个路径：/.env、/.git/config、/.git/HEAD；12-08 14:48:33 ~ 12-08 14:48:34）,"203.0.113.245 - - [08/Dec/2026:14:48:34 +0800] ""GET /.git/HEAD HTTP/1.1"" 200 23 ""-"" ""curl/8.22.0"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 23:54:22,192.0.2.124,敏感文件探测,中,10,sens_conf,应用主配置文件，通常含数据库口令（sens_conf）。归一化后的载荷：/admin/config.php,"192.0.2.124 - - [08/Dec/2026:23:54:22 +0800] ""GET /admin/config.php HTTP/1.0"" 404 531 ""-"" ""xfa1"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 23:44:57,192.0.2.121,扫描器指纹,中,10,ua_scanner,User-Agent 暴露自动化工具特征：paloaltonetworks（自动化工具特征；同类请求已合并）,"192.0.2.121 - - [08/Dec/2026:23:44:57 +0800] ""GET / HTTP/1.1"" 200 2714 ""-"" ""Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 22:16:03,198.51.100.110,扫描器指纹,中,10,ua_scanner,User-Agent 暴露自动化工具特征：ForestEngine（测绘/资产发现引擎，行为接近爬虫但目标明确；同类请求已合并）,"198.51.100.110 - - [08/Dec/2026:22:16:03 +0800] ""GET / HTTP/1.1"" 200 2714 ""-"" ""Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36 ForestEngine/1.0 (+https://forestengine.net/#opt-out)"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 21:35:34,203.0.113.203,目录扫描,中,5,behav_404_burst,60 秒内产生 5 次 404，涉及 5 个不同路径（判定档位：路径分散），符合目录爆破特征,"203.0.113.203 - - [08/Dec/2026:21:35:34 +0800] ""GET /cgi-bin/login.cgi HTTP/1.1"" 404 455 ""-"" ""Mozilla/5.0 (compatible; GenomeCrawlerd/1.0; +https://www.nokia.com/genomecrawler)"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 20:39:36,198.51.100.243,扫描器指纹,中,10,ua_scanner,User-Agent 暴露自动化工具特征：paloaltonetworks（自动化工具特征；同类请求已合并）,"198.51.100.243 - - [08/Dec/2026:20:39:36 +0800] ""GET /.well-known/security.txt HTTP/1.1"" 404 531 ""-"" ""Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"" ""rt=0.000"" ""b=-"" ""port=80""",
+
+2026-12-08 17:39:54,192.0.2.61,扫描器指纹,中,10,ua_scanner,User-Agent 暴露自动化工具特征：zgrab（ZMap 项目的应用层探测器，常与 masscan 配合使用；同类请求已合并）,"192.0.2.61 - - [08/Dec/2026:17:39:54 +0800] ""GET / HTTP/1.1"" 200 2714 ""-"" ""Mozilla/5.0 zgrab/0.x"" ""rt=0.000"" ""b=-"" ""port=80""",
+
