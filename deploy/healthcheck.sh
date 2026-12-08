@@ -47,7 +47,9 @@ docker inspect -f '{{.State.Running}}' "${CONTAINER}" 2>/dev/null | grep -q true
 
 # 3. 业务真的能访问。优先走公网 IP 的完整 DNAT 链路；拿不到公网 IP 才退化成容器内自测
 if [ -n "${MYIP}" ]; then
-  CODE=$(curl -s -o /dev/null -m 5 -w '%{http_code}' "http://${MYIP}/" 2>/dev/null)
+  # 带自定义 UA：这一条会以本机公网 IP 出现在蜜罐 access.log 里（hairpin），
+  # 每天 144 行。打上标记才能在分析时把"自己人"排掉，否则它会混进来源 IP 排名。
+  CODE=$(curl -s -o /dev/null -m 5 -A "hp-healthcheck/1.0" -w "%{http_code}" "http://${MYIP}/" 2>/dev/null)
   [ "${CODE}" = "200" ] || fail "http_${CODE:-000}"
 else
   CODE=$(docker exec "${CONTAINER}" curl -s -o /dev/null -m 5 -w '%{http_code}' http://127.0.0.1/ 2>/dev/null)
