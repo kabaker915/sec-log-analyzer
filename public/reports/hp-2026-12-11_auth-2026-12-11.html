@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>Web 日志安全分析报告 - auth-2026-12-11.log</title>
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:960px;margin:40px auto;padding:0 20px;color:#2C2C2A;line-height:1.7;background:#fff}
+h1{font-size:22px;font-weight:500;border-bottom:2px solid #E24B4A;padding-bottom:10px}
+h2{font-size:16px;font-weight:500;margin-top:32px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border:1px solid #D3D1C7;padding:8px 12px;text-align:left}
+th{background:#F1EFE8;font-weight:500}
+.item{border:1px solid #D3D1C7;border-radius:8px;padding:14px;margin:12px 0}
+.head{display:flex;gap:10px;align-items:center;font-size:13px;flex-wrap:wrap}
+.cat{font-weight:500}
+.sev{color:#fff;border-radius:4px;padding:1px 8px;font-size:12px}
+.ip{font-family:ui-monospace,Consolas,monospace}
+.time{color:#888780;font-size:12px;margin-left:auto}
+.reason{font-size:13px;color:#5F5E5A;margin:8px 0}
+pre.raw{background:#F1EFE8;padding:10px;border-radius:6px;font-size:12px;overflow-x:auto;white-space:pre-wrap;word-break:break-all}
+.ai{background:#E6F1FB;border-left:3px solid #378ADD;padding:10px;font-size:13px;white-space:pre-wrap;border-radius:0 6px 6px 0}
+ul{font-size:13px;color:#5F5E5A}
+/* 打印/导出 PDF：去掉外边距，条目不要从中间断开 */
+@media print{
+  @page{margin:16mm 14mm}
+  body{max-width:none;margin:0;padding:0}
+  .item,.ai,pre.raw{break-inside:avoid;page-break-inside:avoid}
+  h2{break-after:avoid;page-break-after:avoid}
+  tr{break-inside:avoid}
+}
+</style></head><body>
+<h1>Web 日志安全分析报告</h1>
+<p style="color:#888780;font-size:13px">源文件：auth-2026-12-11.log</p>
+<h2>一、概览</h2>
+<table><tbody><tr><td>日志文件</td><td>auth-2026-12-11.log</td></tr>
+<tr><td>解析成功行数</td><td>634</td></tr>
+<tr><td>解析失败行数</td><td>0（0.00%）</td></tr>
+<tr><td>跳过（无来源 IP）</td><td>1164</td></tr>
+<tr><td>告警总数</td><td>1</td></tr>
+<tr><td>涉及攻击类型</td><td>SSH探测</td></tr>
+<tr><td>严重 / 高危</td><td>0 / 0</td></tr>
+<tr><td>告警最多来源 IP</td><td>203.0.113.111（1 次）</td></tr>
+<tr><td>分析耗时</td><td>9 ms</td></tr></tbody></table>
+<h2>二、攻击类型分布</h2>
+<table><thead><tr><th>攻击类型</th><th>告警数</th></tr></thead><tbody><tr><td>SSH探测</td><td>1</td></tr></tbody></table>
+<h2>三、告警明细</h2>
+<div class="item">
+  <div class="head">
+    <span class="cat">SSH探测</span>
+    <span class="sev" style="background:#BA7517">中</span>
+    <span class="ip">203.0.113.111</span>
+    <span class="time">2026-12-11 03:53:33</span>
+  </div>
+  <div class="reason">360 分钟内 20 个不同来源 IP 对 SSH 发起握手探测（最活跃的 203.0.113.111 发了 6 次），属于分布式端口扫描</div>
+  <pre class="raw">Dec 11 03:53:33 srv-fb54487c sshd[196672]: Connection closed by 198.51.100.5 port 45848 [preauth]</pre>
+  
+</div>
+<h2>四、备注</h2><ul><li>文本按 utf-8 解码。</li><li>跳过 1164 行与来源 IP 无关的日志（CRON、systemd-logind、内核等），不计入解析失败。</li><li>AI 研判已关闭，仅输出规则检测结果。</li></ul>
+</body></html>
