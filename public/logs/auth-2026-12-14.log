@@ -1,0 +1,1111 @@
+Dec 14 00:00:01 srv-fb54487c CRON[225888]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:00:01 srv-fb54487c CRON[225888]: pam_unix(cron:session): session closed for user root
+Dec 14 00:05:01 srv-fb54487c CRON[226042]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:05:01 srv-fb54487c CRON[226042]: pam_unix(cron:session): session closed for user root
+Dec 14 00:10:01 srv-fb54487c CRON[226047]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:10:01 srv-fb54487c CRON[226047]: pam_unix(cron:session): session closed for user root
+Dec 14 00:15:01 srv-fb54487c CRON[226091]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:15:01 srv-fb54487c CRON[226091]: pam_unix(cron:session): session closed for user root
+Dec 14 00:17:01 srv-fb54487c CRON[226094]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:17:01 srv-fb54487c CRON[226094]: pam_unix(cron:session): session closed for user root
+Dec 14 00:18:28 srv-fb54487c sshd[226109]: Connection closed by 203.0.113.88 port 37342 [preauth]
+Dec 14 00:20:01 srv-fb54487c CRON[226113]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:20:01 srv-fb54487c CRON[226113]: pam_unix(cron:session): session closed for user root
+Dec 14 00:21:32 srv-fb54487c sshd[226158]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:21:32 srv-fb54487c sshd[226158]: Connection closed by 203.0.113.67 port 33360
+Dec 14 00:22:01 srv-fb54487c sshd[226159]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:22:01 srv-fb54487c sshd[226159]: Connection closed by 203.0.113.67 port 41934
+Dec 14 00:25:01 srv-fb54487c CRON[226161]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:25:01 srv-fb54487c CRON[226161]: pam_unix(cron:session): session closed for user root
+Dec 14 00:28:14 srv-fb54487c sshd[226166]: Connection reset by 198.51.100.180 port 63914 [preauth]
+Dec 14 00:30:01 srv-fb54487c CRON[226168]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:30:01 srv-fb54487c CRON[226168]: pam_unix(cron:session): session closed for user root
+Dec 14 00:30:27 srv-fb54487c sshd[226210]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:30:27 srv-fb54487c sshd[226210]: Connection closed by 192.0.2.20 port 53398
+Dec 14 00:30:51 srv-fb54487c sshd[226211]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:30:51 srv-fb54487c sshd[226211]: Connection closed by 192.0.2.20 port 51518
+Dec 14 00:31:16 srv-fb54487c sshd[226212]: Connection closed by 198.51.100.5 port 51198 [preauth]
+Dec 14 00:35:02 srv-fb54487c CRON[226218]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:35:02 srv-fb54487c CRON[226218]: pam_unix(cron:session): session closed for user root
+Dec 14 00:35:41 srv-fb54487c sshd[226221]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:35:41 srv-fb54487c sshd[226221]: Connection closed by 192.0.2.171 port 35554
+Dec 14 00:35:45 srv-fb54487c sshd[226222]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:35:45 srv-fb54487c sshd[226222]: Connection closed by 192.0.2.171 port 13177
+Dec 14 00:40:01 srv-fb54487c CRON[226223]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:40:01 srv-fb54487c CRON[226223]: pam_unix(cron:session): session closed for user root
+Dec 14 00:42:27 srv-fb54487c sshd[226266]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:42:27 srv-fb54487c sshd[226266]: Connection closed by 203.0.113.91 port 55886
+Dec 14 00:42:32 srv-fb54487c sshd[226267]: Connection closed by 203.0.113.91 port 43498 [preauth]
+Dec 14 00:45:01 srv-fb54487c CRON[226269]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:45:01 srv-fb54487c CRON[226269]: pam_unix(cron:session): session closed for user root
+Dec 14 00:50:01 srv-fb54487c CRON[226274]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:50:01 srv-fb54487c CRON[226274]: pam_unix(cron:session): session closed for user root
+Dec 14 00:51:56 srv-fb54487c sshd[226317]: Received disconnect from 198.51.100.2 port 39498:11: Bye Bye [preauth]
+Dec 14 00:51:56 srv-fb54487c sshd[226317]: Disconnected from authenticating user root 198.51.100.2 port 39498 [preauth]
+Dec 14 00:53:32 srv-fb54487c sshd[226322]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:53:32 srv-fb54487c sshd[226322]: Connection closed by 203.0.113.183 port 59845
+Dec 14 00:53:41 srv-fb54487c sshd[226323]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 00:53:41 srv-fb54487c sshd[226323]: Connection closed by 192.0.2.52 port 59806
+Dec 14 00:55:01 srv-fb54487c CRON[226325]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 00:55:01 srv-fb54487c CRON[226325]: pam_unix(cron:session): session closed for user root
+Dec 14 01:00:01 srv-fb54487c CRON[226329]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:00:01 srv-fb54487c CRON[226329]: pam_unix(cron:session): session closed for user root
+Dec 14 01:03:29 srv-fb54487c sshd[226373]: Invalid user ubuntu from 198.51.100.159 port 44198
+Dec 14 01:03:29 srv-fb54487c sshd[226373]: Received disconnect from 198.51.100.159 port 44198:11:  [preauth]
+Dec 14 01:03:29 srv-fb54487c sshd[226373]: Disconnected from invalid user ubuntu 198.51.100.159 port 44198 [preauth]
+Dec 14 01:05:01 srv-fb54487c CRON[226376]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:05:01 srv-fb54487c CRON[226376]: pam_unix(cron:session): session closed for user root
+Dec 14 01:08:04 srv-fb54487c sshd[226379]: Invalid user lhl from 203.0.113.216 port 45884
+Dec 14 01:08:04 srv-fb54487c sshd[226379]: Received disconnect from 203.0.113.216 port 45884:11:  [preauth]
+Dec 14 01:08:04 srv-fb54487c sshd[226379]: Disconnected from invalid user lhl 203.0.113.216 port 45884 [preauth]
+Dec 14 01:10:01 srv-fb54487c CRON[226381]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:10:01 srv-fb54487c CRON[226381]: pam_unix(cron:session): session closed for user root
+Dec 14 01:15:01 srv-fb54487c CRON[226425]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:15:01 srv-fb54487c CRON[226425]: pam_unix(cron:session): session closed for user root
+Dec 14 01:17:01 srv-fb54487c CRON[226429]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:17:01 srv-fb54487c CRON[226429]: pam_unix(cron:session): session closed for user root
+Dec 14 01:20:01 srv-fb54487c CRON[226442]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:20:01 srv-fb54487c CRON[226442]: pam_unix(cron:session): session closed for user root
+Dec 14 01:25:01 srv-fb54487c CRON[226487]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:25:01 srv-fb54487c CRON[226487]: pam_unix(cron:session): session closed for user root
+Dec 14 01:30:01 srv-fb54487c CRON[226492]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:30:01 srv-fb54487c CRON[226492]: pam_unix(cron:session): session closed for user root
+Dec 14 01:32:33 srv-fb54487c sshd[226535]: error: kex_exchange_identification: banner line contains invalid characters
+Dec 14 01:32:33 srv-fb54487c sshd[226535]: banner exchange: Connection from 198.51.100.167 port 59343: invalid format
+Dec 14 01:32:37 srv-fb54487c sshd[226536]: Connection closed by 198.51.100.195 port 32879 [preauth]
+Dec 14 01:35:01 srv-fb54487c CRON[226539]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:35:01 srv-fb54487c CRON[226539]: pam_unix(cron:session): session closed for user root
+Dec 14 01:40:01 srv-fb54487c CRON[226542]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:40:02 srv-fb54487c CRON[226542]: pam_unix(cron:session): session closed for user root
+Dec 14 01:45:01 srv-fb54487c CRON[226585]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:45:01 srv-fb54487c CRON[226585]: pam_unix(cron:session): session closed for user root
+Dec 14 01:50:01 srv-fb54487c CRON[226631]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:50:01 srv-fb54487c CRON[226631]: pam_unix(cron:session): session closed for user root
+Dec 14 01:55:01 srv-fb54487c CRON[226677]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 01:55:01 srv-fb54487c CRON[226677]: pam_unix(cron:session): session closed for user root
+Dec 14 02:00:01 srv-fb54487c CRON[226682]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:00:01 srv-fb54487c CRON[226682]: pam_unix(cron:session): session closed for user root
+Dec 14 02:00:55 srv-fb54487c sshd[226723]: Connection closed by 192.0.2.73 port 54806 [preauth]
+Dec 14 02:05:01 srv-fb54487c CRON[226727]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:05:01 srv-fb54487c CRON[226727]: pam_unix(cron:session): session closed for user root
+Dec 14 02:05:33 srv-fb54487c sshd[226730]: Connection closed by 192.0.2.39 port 45778 [preauth]
+Dec 14 02:10:01 srv-fb54487c CRON[226733]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:10:01 srv-fb54487c CRON[226733]: pam_unix(cron:session): session closed for user root
+Dec 14 02:10:42 srv-fb54487c sshd[226776]: Invalid user jinh from 192.0.2.220 port 40610
+Dec 14 02:10:42 srv-fb54487c sshd[226776]: Received disconnect from 192.0.2.220 port 40610:11:  [preauth]
+Dec 14 02:10:42 srv-fb54487c sshd[226776]: Disconnected from invalid user jinh 192.0.2.220 port 40610 [preauth]
+Dec 14 02:15:01 srv-fb54487c CRON[226780]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:15:01 srv-fb54487c CRON[226780]: pam_unix(cron:session): session closed for user root
+Dec 14 02:17:01 srv-fb54487c CRON[226788]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:17:01 srv-fb54487c CRON[226788]: pam_unix(cron:session): session closed for user root
+Dec 14 02:17:15 srv-fb54487c sshd[226791]: Invalid user user from 198.51.100.160 port 40426
+Dec 14 02:17:15 srv-fb54487c sshd[226791]: Received disconnect from 198.51.100.160 port 40426:11:  [preauth]
+Dec 14 02:17:15 srv-fb54487c sshd[226791]: Disconnected from invalid user user 198.51.100.160 port 40426 [preauth]
+Dec 14 02:17:19 srv-fb54487c sshd[226793]: Invalid user mempool from 192.0.2.224 port 56392
+Dec 14 02:17:19 srv-fb54487c sshd[226793]: Received disconnect from 192.0.2.224 port 56392:11:  [preauth]
+Dec 14 02:17:19 srv-fb54487c sshd[226793]: Disconnected from invalid user mempool 192.0.2.224 port 56392 [preauth]
+Dec 14 02:20:01 srv-fb54487c CRON[226804]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:20:01 srv-fb54487c CRON[226804]: pam_unix(cron:session): session closed for user root
+Dec 14 02:20:14 srv-fb54487c sshd[226848]: Invalid user yyo from 192.0.2.68 port 37018
+Dec 14 02:20:14 srv-fb54487c sshd[226848]: Received disconnect from 192.0.2.68 port 37018:11:  [preauth]
+Dec 14 02:20:14 srv-fb54487c sshd[226848]: Disconnected from invalid user yyo 192.0.2.68 port 37018 [preauth]
+Dec 14 02:25:01 srv-fb54487c CRON[226852]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:25:01 srv-fb54487c CRON[226852]: pam_unix(cron:session): session closed for user root
+Dec 14 02:28:36 srv-fb54487c sshd[226856]: Invalid user jtz from 192.0.2.209 port 49604
+Dec 14 02:28:36 srv-fb54487c sshd[226856]: Received disconnect from 192.0.2.209 port 49604:11:  [preauth]
+Dec 14 02:28:36 srv-fb54487c sshd[226856]: Disconnected from invalid user jtz 192.0.2.209 port 49604 [preauth]
+Dec 14 02:30:01 srv-fb54487c CRON[226858]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:30:02 srv-fb54487c CRON[226858]: pam_unix(cron:session): session closed for user root
+Dec 14 02:33:08 srv-fb54487c sshd[226901]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 02:33:08 srv-fb54487c sshd[226901]: Connection reset by 203.0.113.138 port 33590
+Dec 14 02:35:02 srv-fb54487c CRON[226904]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:35:02 srv-fb54487c CRON[226904]: pam_unix(cron:session): session closed for user root
+Dec 14 02:35:34 srv-fb54487c sshd[226907]: Connection closed by authenticating user root 198.51.100.166 port 43778 [preauth]
+Dec 14 02:40:01 srv-fb54487c CRON[226925]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:40:01 srv-fb54487c CRON[226925]: pam_unix(cron:session): session closed for user root
+Dec 14 02:45:01 srv-fb54487c CRON[226971]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:45:01 srv-fb54487c CRON[226971]: pam_unix(cron:session): session closed for user root
+Dec 14 02:46:46 srv-fb54487c sshd[226991]: Invalid user mainnet from 203.0.113.41 port 60398
+Dec 14 02:46:47 srv-fb54487c sshd[226991]: Received disconnect from 203.0.113.41 port 60398:11:  [preauth]
+Dec 14 02:46:47 srv-fb54487c sshd[226991]: Disconnected from invalid user mainnet 203.0.113.41 port 60398 [preauth]
+Dec 14 02:50:01 srv-fb54487c CRON[226994]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:50:01 srv-fb54487c CRON[226994]: pam_unix(cron:session): session closed for user root
+Dec 14 02:55:01 srv-fb54487c CRON[227037]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 02:55:01 srv-fb54487c CRON[227037]: pam_unix(cron:session): session closed for user root
+Dec 14 02:57:47 srv-fb54487c sshd[227041]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 02:57:47 srv-fb54487c sshd[227041]: Connection closed by 192.0.2.146 port 42642
+Dec 14 02:58:09 srv-fb54487c sshd[227042]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 02:58:09 srv-fb54487c sshd[227042]: Connection closed by 192.0.2.146 port 49654
+Dec 14 03:00:01 srv-fb54487c CRON[227043]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:00:01 srv-fb54487c CRON[227043]: pam_unix(cron:session): session closed for user root
+Dec 14 03:02:13 srv-fb54487c sshd[227089]: Connection closed by 198.51.100.251 port 58639 [preauth]
+Dec 14 03:02:59 srv-fb54487c sshd[227086]: Connection closed by 203.0.113.199 port 42748 [preauth]
+Dec 14 03:04:13 srv-fb54487c sshd[227091]: Connection closed by 203.0.113.238 port 59663 [preauth]
+Dec 14 03:05:01 srv-fb54487c CRON[227094]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:05:01 srv-fb54487c CRON[227094]: pam_unix(cron:session): session closed for user root
+Dec 14 03:10:01 srv-fb54487c CRON[227097]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:10:01 srv-fb54487c CRON[227098]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:10:01 srv-fb54487c CRON[227097]: pam_unix(cron:session): session closed for user root
+Dec 14 03:10:01 srv-fb54487c CRON[227098]: pam_unix(cron:session): session closed for user root
+Dec 14 03:11:06 srv-fb54487c sshd[227142]: Invalid user pby from 192.0.2.80 port 49032
+Dec 14 03:11:06 srv-fb54487c sshd[227142]: Received disconnect from 192.0.2.80 port 49032:11:  [preauth]
+Dec 14 03:11:06 srv-fb54487c sshd[227142]: Disconnected from invalid user pby 192.0.2.80 port 49032 [preauth]
+Dec 14 03:15:01 srv-fb54487c CRON[227146]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:15:01 srv-fb54487c CRON[227146]: pam_unix(cron:session): session closed for user root
+Dec 14 03:16:38 srv-fb54487c sshd[227149]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 03:16:38 srv-fb54487c sshd[227149]: Connection closed by 198.51.100.141 port 33536
+Dec 14 03:17:01 srv-fb54487c CRON[227150]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:17:01 srv-fb54487c CRON[227150]: pam_unix(cron:session): session closed for user root
+Dec 14 03:17:19 srv-fb54487c sshd[227158]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 03:17:19 srv-fb54487c sshd[227158]: Connection closed by 198.51.100.141 port 35610
+Dec 14 03:20:01 srv-fb54487c CRON[227163]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:20:01 srv-fb54487c CRON[227163]: pam_unix(cron:session): session closed for user root
+Dec 14 03:20:09 srv-fb54487c sshd[227205]: Invalid user pool from 192.0.2.220 port 38296
+Dec 14 03:20:10 srv-fb54487c sshd[227205]: Received disconnect from 192.0.2.220 port 38296:11:  [preauth]
+Dec 14 03:20:10 srv-fb54487c sshd[227205]: Disconnected from invalid user pool 192.0.2.220 port 38296 [preauth]
+Dec 14 03:25:01 srv-fb54487c CRON[227210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:25:01 srv-fb54487c CRON[227210]: pam_unix(cron:session): session closed for user root
+Dec 14 03:26:33 srv-fb54487c sshd[227221]: Invalid user ubuntu from 198.51.100.159 port 37840
+Dec 14 03:26:33 srv-fb54487c sshd[227221]: Received disconnect from 198.51.100.159 port 37840:11:  [preauth]
+Dec 14 03:26:33 srv-fb54487c sshd[227221]: Disconnected from invalid user ubuntu 198.51.100.159 port 37840 [preauth]
+Dec 14 03:30:01 srv-fb54487c CRON[227224]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:30:02 srv-fb54487c CRON[227224]: pam_unix(cron:session): session closed for user root
+Dec 14 03:35:01 srv-fb54487c CRON[227267]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:35:01 srv-fb54487c CRON[227267]: pam_unix(cron:session): session closed for user root
+Dec 14 03:40:01 srv-fb54487c CRON[227271]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:40:01 srv-fb54487c CRON[227271]: pam_unix(cron:session): session closed for user root
+Dec 14 03:45:01 srv-fb54487c CRON[227315]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:45:01 srv-fb54487c CRON[227315]: pam_unix(cron:session): session closed for user root
+Dec 14 03:48:51 srv-fb54487c sshd[227334]: Invalid user yjj from 203.0.113.87 port 34430
+Dec 14 03:48:51 srv-fb54487c sshd[227334]: Received disconnect from 203.0.113.87 port 34430:11:  [preauth]
+Dec 14 03:48:51 srv-fb54487c sshd[227334]: Disconnected from invalid user yjj 203.0.113.87 port 34430 [preauth]
+Dec 14 03:50:01 srv-fb54487c CRON[227336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:50:01 srv-fb54487c CRON[227336]: pam_unix(cron:session): session closed for user root
+Dec 14 03:53:06 srv-fb54487c sshd[227826]: Connection closed by 192.0.2.217 port 58952 [preauth]
+Dec 14 03:55:01 srv-fb54487c CRON[227829]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 03:55:01 srv-fb54487c CRON[227829]: pam_unix(cron:session): session closed for user root
+Dec 14 03:56:20 srv-fb54487c sshd[227833]: Invalid user bug from 192.0.2.197 port 41912
+Dec 14 03:56:21 srv-fb54487c sshd[227833]: Received disconnect from 192.0.2.197 port 41912:11:  [preauth]
+Dec 14 03:56:21 srv-fb54487c sshd[227833]: Disconnected from invalid user bug 192.0.2.197 port 41912 [preauth]
+Dec 14 04:00:01 srv-fb54487c CRON[227835]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:00:01 srv-fb54487c CRON[227835]: pam_unix(cron:session): session closed for user root
+Dec 14 04:05:01 srv-fb54487c CRON[227878]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:05:01 srv-fb54487c CRON[227878]: pam_unix(cron:session): session closed for user root
+Dec 14 04:10:01 srv-fb54487c CRON[227882]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:10:01 srv-fb54487c CRON[227882]: pam_unix(cron:session): session closed for user root
+Dec 14 04:15:01 srv-fb54487c CRON[227942]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:15:01 srv-fb54487c CRON[227942]: pam_unix(cron:session): session closed for user root
+Dec 14 04:15:17 srv-fb54487c sshd[227945]: Invalid user xxzhang from 203.0.113.254 port 43694
+Dec 14 04:15:17 srv-fb54487c sshd[227945]: Received disconnect from 203.0.113.254 port 43694:11:  [preauth]
+Dec 14 04:15:17 srv-fb54487c sshd[227945]: Disconnected from invalid user xxzhang 203.0.113.254 port 43694 [preauth]
+Dec 14 04:17:01 srv-fb54487c CRON[227952]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:17:01 srv-fb54487c CRON[227952]: pam_unix(cron:session): session closed for user root
+Dec 14 04:17:33 srv-fb54487c sshd[227959]: Invalid user rxr from 192.0.2.224 port 38892
+Dec 14 04:17:34 srv-fb54487c sshd[227959]: Received disconnect from 192.0.2.224 port 38892:11:  [preauth]
+Dec 14 04:17:34 srv-fb54487c sshd[227959]: Disconnected from invalid user rxr 192.0.2.224 port 38892 [preauth]
+Dec 14 04:20:01 srv-fb54487c CRON[227965]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:20:01 srv-fb54487c CRON[227965]: pam_unix(cron:session): session closed for user root
+Dec 14 04:22:25 srv-fb54487c sshd[228011]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 04:22:25 srv-fb54487c sshd[228011]: Connection closed by 192.0.2.1 port 53110
+Dec 14 04:23:10 srv-fb54487c sshd[228012]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 04:23:10 srv-fb54487c sshd[228012]: Connection closed by 192.0.2.1 port 47870
+Dec 14 04:24:15 srv-fb54487c sshd[228014]: Invalid user xpb from 198.51.100.216 port 50938
+Dec 14 04:24:16 srv-fb54487c sshd[228014]: Received disconnect from 198.51.100.216 port 50938:11:  [preauth]
+Dec 14 04:24:16 srv-fb54487c sshd[228014]: Disconnected from invalid user xpb 198.51.100.216 port 50938 [preauth]
+Dec 14 04:25:01 srv-fb54487c CRON[228016]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:25:01 srv-fb54487c CRON[228016]: pam_unix(cron:session): session closed for user root
+Dec 14 04:29:41 srv-fb54487c sshd[228020]: Invalid user centos from 192.0.2.220 port 58950
+Dec 14 04:29:42 srv-fb54487c sshd[228020]: Received disconnect from 192.0.2.220 port 58950:11:  [preauth]
+Dec 14 04:29:42 srv-fb54487c sshd[228020]: Disconnected from invalid user centos 192.0.2.220 port 58950 [preauth]
+Dec 14 04:30:01 srv-fb54487c CRON[228023]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:30:02 srv-fb54487c CRON[228023]: pam_unix(cron:session): session closed for user root
+Dec 14 04:35:01 srv-fb54487c CRON[228066]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:35:01 srv-fb54487c CRON[228066]: pam_unix(cron:session): session closed for user root
+Dec 14 04:40:01 srv-fb54487c CRON[228070]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:40:01 srv-fb54487c CRON[228070]: pam_unix(cron:session): session closed for user root
+Dec 14 04:45:01 srv-fb54487c CRON[228114]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:45:01 srv-fb54487c CRON[228114]: pam_unix(cron:session): session closed for user root
+Dec 14 04:50:01 srv-fb54487c CRON[228120]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:50:01 srv-fb54487c CRON[228120]: pam_unix(cron:session): session closed for user root
+Dec 14 04:53:27 srv-fb54487c sshd[228163]: Invalid user wyc from 203.0.113.87 port 42888
+Dec 14 04:53:27 srv-fb54487c sshd[228163]: Received disconnect from 203.0.113.87 port 42888:11:  [preauth]
+Dec 14 04:53:27 srv-fb54487c sshd[228163]: Disconnected from invalid user wyc 203.0.113.87 port 42888 [preauth]
+Dec 14 04:54:51 srv-fb54487c sshd[228166]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 04:54:51 srv-fb54487c sshd[228166]: Connection closed by 192.0.2.84 port 39610
+Dec 14 04:55:01 srv-fb54487c CRON[228167]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 04:55:01 srv-fb54487c CRON[228167]: pam_unix(cron:session): session closed for user root
+Dec 14 04:55:53 srv-fb54487c sshd[228171]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 04:55:53 srv-fb54487c sshd[228171]: Connection closed by 192.0.2.84 port 58008
+Dec 14 04:58:58 srv-fb54487c sshd[228172]: Invalid user dyx from 203.0.113.41 port 54576
+Dec 14 04:58:58 srv-fb54487c sshd[228172]: Received disconnect from 203.0.113.41 port 54576:11:  [preauth]
+Dec 14 04:58:58 srv-fb54487c sshd[228172]: Disconnected from invalid user dyx 203.0.113.41 port 54576 [preauth]
+Dec 14 05:00:01 srv-fb54487c CRON[228174]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:00:01 srv-fb54487c CRON[228174]: pam_unix(cron:session): session closed for user root
+Dec 14 05:04:03 srv-fb54487c sshd[228217]: Invalid user ubuntu from 203.0.113.254 port 57156
+Dec 14 05:04:03 srv-fb54487c sshd[228217]: Received disconnect from 203.0.113.254 port 57156:11:  [preauth]
+Dec 14 05:04:03 srv-fb54487c sshd[228217]: Disconnected from invalid user ubuntu 203.0.113.254 port 57156 [preauth]
+Dec 14 05:05:01 srv-fb54487c CRON[228220]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:05:01 srv-fb54487c CRON[228220]: pam_unix(cron:session): session closed for user root
+Dec 14 05:09:11 srv-fb54487c sshd[228223]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 05:09:11 srv-fb54487c sshd[228223]: Connection closed by 198.51.100.8 port 34526
+Dec 14 05:09:47 srv-fb54487c sshd[228224]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 05:09:47 srv-fb54487c sshd[228224]: Connection reset by 198.51.100.62 port 53933
+Dec 14 05:09:51 srv-fb54487c sshd[228225]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 05:09:51 srv-fb54487c sshd[228225]: Connection closed by 198.51.100.8 port 44868
+Dec 14 05:10:01 srv-fb54487c CRON[228226]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:10:01 srv-fb54487c CRON[228226]: pam_unix(cron:session): session closed for user root
+Dec 14 05:15:01 srv-fb54487c CRON[228285]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:15:01 srv-fb54487c CRON[228285]: pam_unix(cron:session): session closed for user root
+Dec 14 05:17:01 srv-fb54487c CRON[228293]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:17:01 srv-fb54487c CRON[228293]: pam_unix(cron:session): session closed for user root
+Dec 14 05:20:01 srv-fb54487c CRON[228302]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:20:01 srv-fb54487c CRON[228302]: pam_unix(cron:session): session closed for user root
+Dec 14 05:25:01 srv-fb54487c CRON[228348]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:25:01 srv-fb54487c CRON[228348]: pam_unix(cron:session): session closed for user root
+Dec 14 05:30:01 srv-fb54487c CRON[228354]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:30:02 srv-fb54487c CRON[228354]: pam_unix(cron:session): session closed for user root
+Dec 14 05:31:10 srv-fb54487c sshd[228352]: Connection closed by 203.0.113.199 port 43736 [preauth]
+Dec 14 05:35:01 srv-fb54487c CRON[228398]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:35:01 srv-fb54487c CRON[228398]: pam_unix(cron:session): session closed for user root
+Dec 14 05:40:01 srv-fb54487c CRON[228402]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:40:01 srv-fb54487c CRON[228402]: pam_unix(cron:session): session closed for user root
+Dec 14 05:40:48 srv-fb54487c sshd[228443]: Invalid user wrj from 192.0.2.197 port 38124
+Dec 14 05:40:49 srv-fb54487c sshd[228443]: Received disconnect from 192.0.2.197 port 38124:11:  [preauth]
+Dec 14 05:40:49 srv-fb54487c sshd[228443]: Disconnected from invalid user wrj 192.0.2.197 port 38124 [preauth]
+Dec 14 05:43:21 srv-fb54487c sshd[228446]: Invalid user dyx from 203.0.113.41 port 52636
+Dec 14 05:43:21 srv-fb54487c sshd[228446]: Received disconnect from 203.0.113.41 port 52636:11:  [preauth]
+Dec 14 05:43:21 srv-fb54487c sshd[228446]: Disconnected from invalid user dyx 203.0.113.41 port 52636 [preauth]
+Dec 14 05:45:01 srv-fb54487c CRON[228449]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:45:01 srv-fb54487c CRON[228449]: pam_unix(cron:session): session closed for user root
+Dec 14 05:50:01 srv-fb54487c CRON[228452]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:50:01 srv-fb54487c CRON[228452]: pam_unix(cron:session): session closed for user root
+Dec 14 05:55:01 srv-fb54487c CRON[228499]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 05:55:01 srv-fb54487c CRON[228499]: pam_unix(cron:session): session closed for user root
+Dec 14 06:00:01 srv-fb54487c CRON[228503]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:00:01 srv-fb54487c CRON[228503]: pam_unix(cron:session): session closed for user root
+Dec 14 06:04:21 srv-fb54487c sshd[228547]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 06:04:21 srv-fb54487c sshd[228547]: Connection closed by 203.0.113.180 port 36080
+Dec 14 06:05:01 srv-fb54487c CRON[228548]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:05:01 srv-fb54487c CRON[228548]: pam_unix(cron:session): session closed for user root
+Dec 14 06:05:51 srv-fb54487c sshd[228552]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 06:05:51 srv-fb54487c sshd[228552]: Connection closed by 203.0.113.180 port 36447
+Dec 14 06:09:04 srv-fb54487c sshd[228624]: Connection reset by 192.0.2.219 port 63290 [preauth]
+Dec 14 06:10:01 srv-fb54487c CRON[228626]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:10:01 srv-fb54487c CRON[228626]: pam_unix(cron:session): session closed for user root
+Dec 14 06:15:01 srv-fb54487c CRON[228671]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:15:01 srv-fb54487c CRON[228671]: pam_unix(cron:session): session closed for user root
+Dec 14 06:17:01 srv-fb54487c CRON[228679]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:17:01 srv-fb54487c CRON[228679]: pam_unix(cron:session): session closed for user root
+Dec 14 06:20:01 srv-fb54487c CRON[228686]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:20:01 srv-fb54487c CRON[228686]: pam_unix(cron:session): session closed for user root
+Dec 14 06:25:01 srv-fb54487c CRON[228732]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:25:01 srv-fb54487c CRON[228731]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:25:01 srv-fb54487c CRON[228732]: pam_unix(cron:session): session closed for user root
+Dec 14 06:25:01 srv-fb54487c CRON[228731]: pam_unix(cron:session): session closed for user root
+Dec 14 06:30:01 srv-fb54487c CRON[228747]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:30:02 srv-fb54487c CRON[228747]: pam_unix(cron:session): session closed for user root
+Dec 14 06:35:01 srv-fb54487c CRON[228789]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:35:01 srv-fb54487c CRON[228789]: pam_unix(cron:session): session closed for user root
+Dec 14 06:36:32 srv-fb54487c sshd[228793]: Invalid user ollama from 192.0.2.80 port 54156
+Dec 14 06:36:32 srv-fb54487c sshd[228793]: Received disconnect from 192.0.2.80 port 54156:11:  [preauth]
+Dec 14 06:36:32 srv-fb54487c sshd[228793]: Disconnected from invalid user ollama 192.0.2.80 port 54156 [preauth]
+Dec 14 06:40:01 srv-fb54487c CRON[228795]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:40:01 srv-fb54487c CRON[228795]: pam_unix(cron:session): session closed for user root
+Dec 14 06:40:12 srv-fb54487c sshd[228836]: Received disconnect from 192.0.2.51 port 53652:11: Bye Bye [preauth]
+Dec 14 06:40:12 srv-fb54487c sshd[228836]: Disconnected from authenticating user root 192.0.2.51 port 53652 [preauth]
+Dec 14 06:45:01 srv-fb54487c CRON[228855]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:45:01 srv-fb54487c CRON[228855]: pam_unix(cron:session): session closed for user root
+Dec 14 06:48:59 srv-fb54487c sshd[228858]: Received disconnect from 192.0.2.51 port 44347:11: Bye Bye [preauth]
+Dec 14 06:48:59 srv-fb54487c sshd[228858]: Disconnected from authenticating user root 192.0.2.51 port 44347 [preauth]
+Dec 14 06:50:01 srv-fb54487c CRON[228863]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:50:01 srv-fb54487c CRON[228863]: pam_unix(cron:session): session closed for user root
+Dec 14 06:51:19 srv-fb54487c sshd[228905]: Received disconnect from 192.0.2.51 port 60099:11: Bye Bye [preauth]
+Dec 14 06:51:19 srv-fb54487c sshd[228905]: Disconnected from authenticating user root 192.0.2.51 port 60099 [preauth]
+Dec 14 06:52:29 srv-fb54487c sshd[228908]: Received disconnect from 192.0.2.51 port 39741:11: Bye Bye [preauth]
+Dec 14 06:52:29 srv-fb54487c sshd[228908]: Disconnected from authenticating user root 192.0.2.51 port 39741 [preauth]
+Dec 14 06:52:35 srv-fb54487c sshd[228910]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 06:52:35 srv-fb54487c sshd[228910]: Connection closed by 203.0.113.230 port 43817
+Dec 14 06:53:38 srv-fb54487c sshd[228911]: Invalid user github-runner from 192.0.2.51 port 47618
+Dec 14 06:53:38 srv-fb54487c sshd[228911]: Received disconnect from 192.0.2.51 port 47618:11: Bye Bye [preauth]
+Dec 14 06:53:38 srv-fb54487c sshd[228911]: Disconnected from invalid user github-runner 192.0.2.51 port 47618 [preauth]
+Dec 14 06:55:01 srv-fb54487c CRON[228915]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 06:55:01 srv-fb54487c CRON[228915]: pam_unix(cron:session): session closed for user root
+Dec 14 07:00:01 srv-fb54487c CRON[228919]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:00:01 srv-fb54487c CRON[228919]: pam_unix(cron:session): session closed for user root
+Dec 14 07:00:09 srv-fb54487c sshd[228961]: Received disconnect from 198.51.100.51 port 43378:11: Bye Bye [preauth]
+Dec 14 07:00:09 srv-fb54487c sshd[228961]: Disconnected from authenticating user root 198.51.100.51 port 43378 [preauth]
+Dec 14 07:02:02 srv-fb54487c sshd[228964]: Received disconnect from 198.51.100.51 port 51058:11: Bye Bye [preauth]
+Dec 14 07:02:02 srv-fb54487c sshd[228964]: Disconnected from authenticating user root 198.51.100.51 port 51058 [preauth]
+Dec 14 07:02:54 srv-fb54487c sshd[228966]: Received disconnect from 198.51.100.51 port 42654:11: Bye Bye [preauth]
+Dec 14 07:02:54 srv-fb54487c sshd[228966]: Disconnected from authenticating user root 198.51.100.51 port 42654 [preauth]
+Dec 14 07:03:18 srv-fb54487c sshd[228968]: Received disconnect from 198.51.100.51 port 35736:11: Bye Bye [preauth]
+Dec 14 07:03:18 srv-fb54487c sshd[228968]: Disconnected from authenticating user root 198.51.100.51 port 35736 [preauth]
+Dec 14 07:03:30 srv-fb54487c sshd[228970]: Received disconnect from 198.51.100.51 port 39826:11: Bye Bye [preauth]
+Dec 14 07:03:30 srv-fb54487c sshd[228970]: Disconnected from authenticating user root 198.51.100.51 port 39826 [preauth]
+Dec 14 07:05:01 srv-fb54487c CRON[228988]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:05:01 srv-fb54487c CRON[228988]: pam_unix(cron:session): session closed for user root
+Dec 14 07:06:14 srv-fb54487c sshd[228992]: Received disconnect from 192.0.2.124 port 47312:11: Bye Bye [preauth]
+Dec 14 07:06:14 srv-fb54487c sshd[228992]: Disconnected from authenticating user root 192.0.2.124 port 47312 [preauth]
+Dec 14 07:10:01 srv-fb54487c CRON[228997]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:10:01 srv-fb54487c CRON[228997]: pam_unix(cron:session): session closed for user root
+Dec 14 07:10:25 srv-fb54487c sshd[229039]: Received disconnect from 192.0.2.124 port 51964:11: Bye Bye [preauth]
+Dec 14 07:10:25 srv-fb54487c sshd[229039]: Disconnected from authenticating user root 192.0.2.124 port 51964 [preauth]
+Dec 14 07:14:03 srv-fb54487c sshd[229043]: Received disconnect from 192.0.2.124 port 33076:11: Bye Bye [preauth]
+Dec 14 07:14:03 srv-fb54487c sshd[229043]: Disconnected from authenticating user root 192.0.2.124 port 33076 [preauth]
+Dec 14 07:15:01 srv-fb54487c CRON[229046]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:15:01 srv-fb54487c CRON[229046]: pam_unix(cron:session): session closed for user root
+Dec 14 07:17:01 srv-fb54487c CRON[229054]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:17:01 srv-fb54487c CRON[229054]: pam_unix(cron:session): session closed for user root
+Dec 14 07:20:01 srv-fb54487c CRON[229071]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:20:01 srv-fb54487c CRON[229071]: pam_unix(cron:session): session closed for user root
+Dec 14 07:21:17 srv-fb54487c sshd[229116]: Received disconnect from 192.0.2.124 port 49926:11: Bye Bye [preauth]
+Dec 14 07:21:17 srv-fb54487c sshd[229116]: Disconnected from authenticating user root 192.0.2.124 port 49926 [preauth]
+Dec 14 07:24:58 srv-fb54487c sshd[229120]: Invalid user steam from 192.0.2.124 port 46308
+Dec 14 07:24:58 srv-fb54487c sshd[229120]: Received disconnect from 192.0.2.124 port 46308:11: Bye Bye [preauth]
+Dec 14 07:24:58 srv-fb54487c sshd[229120]: Disconnected from invalid user steam 192.0.2.124 port 46308 [preauth]
+Dec 14 07:25:01 srv-fb54487c CRON[229123]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:25:01 srv-fb54487c CRON[229123]: pam_unix(cron:session): session closed for user root
+Dec 14 07:28:37 srv-fb54487c sshd[229127]: Received disconnect from 192.0.2.124 port 45642:11: Bye Bye [preauth]
+Dec 14 07:28:37 srv-fb54487c sshd[229127]: Disconnected from authenticating user root 192.0.2.124 port 45642 [preauth]
+Dec 14 07:30:01 srv-fb54487c CRON[229129]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:30:02 srv-fb54487c CRON[229129]: pam_unix(cron:session): session closed for user root
+Dec 14 07:32:12 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 20 seq 2 [preauth]
+Dec 14 07:32:12 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 30 seq 3 [preauth]
+Dec 14 07:32:14 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 20 seq 4 [preauth]
+Dec 14 07:32:14 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 30 seq 5 [preauth]
+Dec 14 07:32:15 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 20 seq 6 [preauth]
+Dec 14 07:32:15 srv-fb54487c sshd[229172]: error: kex_protocol_error: type 30 seq 7 [preauth]
+Dec 14 07:32:43 srv-fb54487c sshd[229172]: Connection reset by 198.51.100.246 port 21319 [preauth]
+Dec 14 07:32:48 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 20 seq 2 [preauth]
+Dec 14 07:32:48 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 30 seq 3 [preauth]
+Dec 14 07:32:50 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 20 seq 4 [preauth]
+Dec 14 07:32:50 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 30 seq 5 [preauth]
+Dec 14 07:32:52 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 20 seq 6 [preauth]
+Dec 14 07:32:52 srv-fb54487c sshd[229174]: error: kex_protocol_error: type 30 seq 7 [preauth]
+Dec 14 07:33:22 srv-fb54487c sshd[229176]: Connection closed by 198.51.100.246 port 20054 [preauth]
+Dec 14 07:35:01 srv-fb54487c CRON[229179]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:35:01 srv-fb54487c CRON[229179]: pam_unix(cron:session): session closed for user root
+Dec 14 07:39:27 srv-fb54487c sshd[229183]: Received disconnect from 192.0.2.124 port 35808:11: Bye Bye [preauth]
+Dec 14 07:39:27 srv-fb54487c sshd[229183]: Disconnected from authenticating user root 192.0.2.124 port 35808 [preauth]
+Dec 14 07:40:01 srv-fb54487c CRON[229185]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:40:01 srv-fb54487c CRON[229185]: pam_unix(cron:session): session closed for user root
+Dec 14 07:45:01 srv-fb54487c CRON[229228]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:45:01 srv-fb54487c CRON[229228]: pam_unix(cron:session): session closed for user root
+Dec 14 07:50:01 srv-fb54487c CRON[229252]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:50:01 srv-fb54487c CRON[229252]: pam_unix(cron:session): session closed for user root
+Dec 14 07:55:01 srv-fb54487c CRON[229298]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 07:55:01 srv-fb54487c CRON[229298]: pam_unix(cron:session): session closed for user root
+Dec 14 07:56:54 srv-fb54487c sshd[229302]: Invalid user ywy from 203.0.113.41 port 46372
+Dec 14 07:56:54 srv-fb54487c sshd[229302]: Received disconnect from 203.0.113.41 port 46372:11:  [preauth]
+Dec 14 07:56:54 srv-fb54487c sshd[229302]: Disconnected from invalid user ywy 203.0.113.41 port 46372 [preauth]
+Dec 14 07:59:09 srv-fb54487c sshd[229306]: Received disconnect from 203.0.113.36 port 39932:11: Bye Bye [preauth]
+Dec 14 07:59:09 srv-fb54487c sshd[229306]: Disconnected from authenticating user root 203.0.113.36 port 39932 [preauth]
+Dec 14 08:00:01 srv-fb54487c CRON[229308]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:00:01 srv-fb54487c CRON[229308]: pam_unix(cron:session): session closed for user root
+Dec 14 08:03:06 srv-fb54487c sshd[229351]: Received disconnect from 192.0.2.118 port 45800:11: Bye Bye [preauth]
+Dec 14 08:03:06 srv-fb54487c sshd[229351]: Disconnected from authenticating user root 192.0.2.118 port 45800 [preauth]
+Dec 14 08:05:01 srv-fb54487c CRON[229353]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:05:01 srv-fb54487c CRON[229353]: pam_unix(cron:session): session closed for user root
+Dec 14 08:07:11 srv-fb54487c sshd[229358]: Received disconnect from 203.0.113.36 port 41150:11: Bye Bye [preauth]
+Dec 14 08:07:11 srv-fb54487c sshd[229358]: Disconnected from authenticating user root 203.0.113.36 port 41150 [preauth]
+Dec 14 08:07:37 srv-fb54487c sshd[229360]: Received disconnect from 192.0.2.118 port 40656:11: Bye Bye [preauth]
+Dec 14 08:07:37 srv-fb54487c sshd[229360]: Disconnected from authenticating user root 192.0.2.118 port 40656 [preauth]
+Dec 14 08:08:30 srv-fb54487c sshd[229362]: Invalid user github-runner from 203.0.113.36 port 33590
+Dec 14 08:08:30 srv-fb54487c sshd[229362]: Received disconnect from 203.0.113.36 port 33590:11: Bye Bye [preauth]
+Dec 14 08:08:30 srv-fb54487c sshd[229362]: Disconnected from invalid user github-runner 203.0.113.36 port 33590 [preauth]
+Dec 14 08:08:54 srv-fb54487c sshd[229364]: Received disconnect from 192.0.2.118 port 60606:11: Bye Bye [preauth]
+Dec 14 08:08:54 srv-fb54487c sshd[229364]: Disconnected from authenticating user root 192.0.2.118 port 60606 [preauth]
+Dec 14 08:09:49 srv-fb54487c sshd[229366]: Received disconnect from 203.0.113.36 port 54268:11: Bye Bye [preauth]
+Dec 14 08:09:49 srv-fb54487c sshd[229366]: Disconnected from authenticating user root 203.0.113.36 port 54268 [preauth]
+Dec 14 08:10:01 srv-fb54487c CRON[229368]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:10:01 srv-fb54487c CRON[229368]: pam_unix(cron:session): session closed for user root
+Dec 14 08:10:10 srv-fb54487c sshd[229410]: Received disconnect from 192.0.2.118 port 52312:11: Bye Bye [preauth]
+Dec 14 08:10:10 srv-fb54487c sshd[229410]: Disconnected from authenticating user root 192.0.2.118 port 52312 [preauth]
+Dec 14 08:11:06 srv-fb54487c sshd[229412]: Received disconnect from 203.0.113.36 port 46710:11: Bye Bye [preauth]
+Dec 14 08:11:06 srv-fb54487c sshd[229412]: Disconnected from authenticating user root 203.0.113.36 port 46710 [preauth]
+Dec 14 08:11:23 srv-fb54487c sshd[229414]: Received disconnect from 192.0.2.118 port 44022:11: Bye Bye [preauth]
+Dec 14 08:11:23 srv-fb54487c sshd[229414]: Disconnected from authenticating user root 192.0.2.118 port 44022 [preauth]
+Dec 14 08:12:22 srv-fb54487c sshd[229417]: Received disconnect from 203.0.113.36 port 39146:11: Bye Bye [preauth]
+Dec 14 08:12:22 srv-fb54487c sshd[229417]: Disconnected from authenticating user root 203.0.113.36 port 39146 [preauth]
+Dec 14 08:12:35 srv-fb54487c sshd[229419]: Received disconnect from 192.0.2.118 port 35728:11: Bye Bye [preauth]
+Dec 14 08:12:35 srv-fb54487c sshd[229419]: Disconnected from authenticating user root 192.0.2.118 port 35728 [preauth]
+Dec 14 08:13:39 srv-fb54487c sshd[229421]: Invalid user steam from 203.0.113.36 port 59818
+Dec 14 08:13:39 srv-fb54487c sshd[229421]: Received disconnect from 203.0.113.36 port 59818:11: Bye Bye [preauth]
+Dec 14 08:13:40 srv-fb54487c sshd[229421]: Disconnected from invalid user steam 203.0.113.36 port 59818 [preauth]
+Dec 14 08:13:48 srv-fb54487c sshd[229423]: Invalid user github-runner from 192.0.2.118 port 55668
+Dec 14 08:13:48 srv-fb54487c sshd[229423]: Received disconnect from 192.0.2.118 port 55668:11: Bye Bye [preauth]
+Dec 14 08:13:48 srv-fb54487c sshd[229423]: Disconnected from invalid user github-runner 192.0.2.118 port 55668 [preauth]
+Dec 14 08:14:59 srv-fb54487c sshd[229425]: Received disconnect from 203.0.113.36 port 52248:11: Bye Bye [preauth]
+Dec 14 08:14:59 srv-fb54487c sshd[229425]: Disconnected from authenticating user root 203.0.113.36 port 52248 [preauth]
+Dec 14 08:15:01 srv-fb54487c CRON[229427]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:15:01 srv-fb54487c CRON[229427]: pam_unix(cron:session): session closed for user root
+Dec 14 08:15:04 srv-fb54487c sshd[229431]: Invalid user steam from 192.0.2.118 port 47370
+Dec 14 08:15:04 srv-fb54487c sshd[229431]: Received disconnect from 192.0.2.118 port 47370:11: Bye Bye [preauth]
+Dec 14 08:15:04 srv-fb54487c sshd[229431]: Disconnected from invalid user steam 192.0.2.118 port 47370 [preauth]
+Dec 14 08:16:07 srv-fb54487c sshd[229438]: Received disconnect from 203.0.113.36 port 44688:11: Bye Bye [preauth]
+Dec 14 08:16:07 srv-fb54487c sshd[229438]: Disconnected from authenticating user root 203.0.113.36 port 44688 [preauth]
+Dec 14 08:16:14 srv-fb54487c sshd[229440]: Received disconnect from 192.0.2.118 port 39078:11: Bye Bye [preauth]
+Dec 14 08:16:14 srv-fb54487c sshd[229440]: Disconnected from authenticating user root 192.0.2.118 port 39078 [preauth]
+Dec 14 08:17:01 srv-fb54487c CRON[229442]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:17:01 srv-fb54487c CRON[229442]: pam_unix(cron:session): session closed for user root
+Dec 14 08:17:25 srv-fb54487c sshd[229445]: Received disconnect from 203.0.113.36 port 37128:11: Bye Bye [preauth]
+Dec 14 08:17:25 srv-fb54487c sshd[229445]: Disconnected from authenticating user root 203.0.113.36 port 37128 [preauth]
+Dec 14 08:17:28 srv-fb54487c sshd[229447]: Received disconnect from 192.0.2.118 port 59016:11: Bye Bye [preauth]
+Dec 14 08:17:28 srv-fb54487c sshd[229447]: Disconnected from authenticating user root 192.0.2.118 port 59016 [preauth]
+Dec 14 08:20:01 srv-fb54487c CRON[229453]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:20:01 srv-fb54487c CRON[229453]: pam_unix(cron:session): session closed for user root
+Dec 14 08:23:06 srv-fb54487c sshd[229498]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 08:23:06 srv-fb54487c sshd[229498]: Connection closed by 198.51.100.108 port 39016
+Dec 14 08:24:20 srv-fb54487c sshd[229499]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 08:24:20 srv-fb54487c sshd[229499]: Connection closed by 198.51.100.108 port 35846
+Dec 14 08:25:01 srv-fb54487c CRON[229501]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:25:01 srv-fb54487c CRON[229501]: pam_unix(cron:session): session closed for user root
+Dec 14 08:30:01 srv-fb54487c CRON[229505]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:30:02 srv-fb54487c CRON[229505]: pam_unix(cron:session): session closed for user root
+Dec 14 08:35:01 srv-fb54487c CRON[229548]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:35:01 srv-fb54487c CRON[229548]: pam_unix(cron:session): session closed for user root
+Dec 14 08:38:08 srv-fb54487c sshd[229552]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Dec 14 08:38:08 srv-fb54487c sshd[229552]: banner exchange: Connection from 192.0.2.50 port 48072: invalid format
+Dec 14 08:38:09 srv-fb54487c sshd[229553]: error: kex_exchange_identification: client sent invalid protocol identifier "GET /favicon.ico HTTP/1.1"
+Dec 14 08:38:09 srv-fb54487c sshd[229553]: banner exchange: Connection from 192.0.2.50 port 48076: invalid format
+Dec 14 08:40:01 srv-fb54487c CRON[229554]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:40:01 srv-fb54487c CRON[229554]: pam_unix(cron:session): session closed for user root
+Dec 14 08:42:04 srv-fb54487c sshd[229596]: Invalid user wzk from 203.0.113.41 port 44220
+Dec 14 08:42:04 srv-fb54487c sshd[229596]: Received disconnect from 203.0.113.41 port 44220:11:  [preauth]
+Dec 14 08:42:04 srv-fb54487c sshd[229596]: Disconnected from invalid user wzk 203.0.113.41 port 44220 [preauth]
+Dec 14 08:45:01 srv-fb54487c CRON[229599]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:45:01 srv-fb54487c CRON[229599]: pam_unix(cron:session): session closed for user root
+Dec 14 08:50:01 srv-fb54487c CRON[229602]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:50:01 srv-fb54487c CRON[229602]: pam_unix(cron:session): session closed for user root
+Dec 14 08:55:01 srv-fb54487c CRON[229650]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 08:55:01 srv-fb54487c CRON[229650]: pam_unix(cron:session): session closed for user root
+Dec 14 09:00:01 srv-fb54487c CRON[229670]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:00:01 srv-fb54487c CRON[229670]: pam_unix(cron:session): session closed for user root
+Dec 14 09:05:01 srv-fb54487c CRON[229716]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:05:01 srv-fb54487c CRON[229716]: pam_unix(cron:session): session closed for user root
+Dec 14 09:10:01 srv-fb54487c CRON[229719]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:10:01 srv-fb54487c CRON[229719]: pam_unix(cron:session): session closed for user root
+Dec 14 09:15:01 srv-fb54487c CRON[229763]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:15:01 srv-fb54487c CRON[229763]: pam_unix(cron:session): session closed for user root
+Dec 14 09:17:01 srv-fb54487c CRON[229772]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:17:01 srv-fb54487c CRON[229772]: pam_unix(cron:session): session closed for user root
+Dec 14 09:20:01 srv-fb54487c CRON[229780]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:20:01 srv-fb54487c CRON[229780]: pam_unix(cron:session): session closed for user root
+Dec 14 09:25:01 srv-fb54487c CRON[229839]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:25:01 srv-fb54487c CRON[229839]: pam_unix(cron:session): session closed for user root
+Dec 14 09:29:58 srv-fb54487c sshd[229843]: error: kex_exchange_identification: banner line contains invalid characters
+Dec 14 09:29:58 srv-fb54487c sshd[229843]: banner exchange: Connection from 203.0.113.250 port 57208: invalid format
+Dec 14 09:30:01 srv-fb54487c CRON[229844]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:30:02 srv-fb54487c CRON[229844]: pam_unix(cron:session): session closed for user root
+Dec 14 09:30:40 srv-fb54487c sshd[229886]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 09:30:40 srv-fb54487c sshd[229886]: Connection closed by 203.0.113.173 port 49484
+Dec 14 09:30:55 srv-fb54487c sshd[229887]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 09:30:55 srv-fb54487c sshd[229887]: Connection reset by 203.0.113.223 port 61632
+Dec 14 09:32:27 srv-fb54487c sshd[229889]: Connection reset by 203.0.113.223 port 12276 [preauth]
+Dec 14 09:35:01 srv-fb54487c CRON[229891]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:35:01 srv-fb54487c CRON[229891]: pam_unix(cron:session): session closed for user root
+Dec 14 09:40:01 srv-fb54487c CRON[229895]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:40:01 srv-fb54487c CRON[229895]: pam_unix(cron:session): session closed for user root
+Dec 14 09:45:01 srv-fb54487c CRON[229952]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:45:01 srv-fb54487c CRON[229952]: pam_unix(cron:session): session closed for user root
+Dec 14 09:46:50 srv-fb54487c sshd[229957]: Invalid user ys from 192.0.2.197 port 44502
+Dec 14 09:46:50 srv-fb54487c sshd[229957]: Received disconnect from 192.0.2.197 port 44502:11:  [preauth]
+Dec 14 09:46:50 srv-fb54487c sshd[229957]: Disconnected from invalid user ys 192.0.2.197 port 44502 [preauth]
+Dec 14 09:50:01 srv-fb54487c CRON[229960]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:50:01 srv-fb54487c CRON[229960]: pam_unix(cron:session): session closed for user root
+Dec 14 09:55:01 srv-fb54487c CRON[230021]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 09:55:01 srv-fb54487c CRON[230021]: pam_unix(cron:session): session closed for user root
+Dec 14 10:00:01 srv-fb54487c CRON[230026]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:00:01 srv-fb54487c CRON[230026]: pam_unix(cron:session): session closed for user root
+Dec 14 10:03:20 srv-fb54487c sshd[230070]: Invalid user new_user from 192.0.2.80 port 41394
+Dec 14 10:03:21 srv-fb54487c sshd[230070]: Received disconnect from 192.0.2.80 port 41394:11:  [preauth]
+Dec 14 10:03:21 srv-fb54487c sshd[230070]: Disconnected from invalid user new_user 192.0.2.80 port 41394 [preauth]
+Dec 14 10:05:01 srv-fb54487c CRON[230073]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:05:01 srv-fb54487c CRON[230073]: pam_unix(cron:session): session closed for user root
+Dec 14 10:10:01 srv-fb54487c CRON[230110]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:10:01 srv-fb54487c CRON[230110]: pam_unix(cron:session): session closed for user root
+Dec 14 10:13:11 srv-fb54487c sshd[230166]: Invalid user user from 203.0.113.23 port 42842
+Dec 14 10:13:12 srv-fb54487c sshd[230166]: Received disconnect from 203.0.113.23 port 42842:11:  [preauth]
+Dec 14 10:13:12 srv-fb54487c sshd[230166]: Disconnected from invalid user user 203.0.113.23 port 42842 [preauth]
+Dec 14 10:15:01 srv-fb54487c CRON[230182]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:15:01 srv-fb54487c CRON[230182]: pam_unix(cron:session): session closed for user root
+Dec 14 10:17:01 srv-fb54487c CRON[230191]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:17:01 srv-fb54487c CRON[230191]: pam_unix(cron:session): session closed for user root
+Dec 14 10:20:01 srv-fb54487c CRON[230202]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:20:02 srv-fb54487c CRON[230202]: pam_unix(cron:session): session closed for user root
+Dec 14 10:22:29 srv-fb54487c sshd[230248]: Invalid user ys from 192.0.2.197 port 56654
+Dec 14 10:22:30 srv-fb54487c sshd[230248]: Received disconnect from 192.0.2.197 port 56654:11:  [preauth]
+Dec 14 10:22:30 srv-fb54487c sshd[230248]: Disconnected from invalid user ys 192.0.2.197 port 56654 [preauth]
+Dec 14 10:25:01 srv-fb54487c CRON[230250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:25:01 srv-fb54487c CRON[230250]: pam_unix(cron:session): session closed for user root
+Dec 14 10:28:52 srv-fb54487c sshd[230254]: Connection closed by 203.0.113.199 port 55554 [preauth]
+Dec 14 10:30:01 srv-fb54487c CRON[230256]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:30:01 srv-fb54487c CRON[230256]: pam_unix(cron:session): session closed for user root
+Dec 14 10:35:01 srv-fb54487c CRON[230299]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:35:01 srv-fb54487c CRON[230299]: pam_unix(cron:session): session closed for user root
+Dec 14 10:40:01 srv-fb54487c CRON[230302]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:40:01 srv-fb54487c CRON[230302]: pam_unix(cron:session): session closed for user root
+Dec 14 10:40:13 srv-fb54487c sshd[230344]: Connection closed by 203.0.113.163 port 48356 [preauth]
+Dec 14 10:45:01 srv-fb54487c CRON[230347]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:45:01 srv-fb54487c CRON[230347]: pam_unix(cron:session): session closed for user root
+Dec 14 10:50:01 srv-fb54487c CRON[230354]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:50:01 srv-fb54487c CRON[230354]: pam_unix(cron:session): session closed for user root
+Dec 14 10:55:01 srv-fb54487c CRON[230399]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 10:55:01 srv-fb54487c CRON[230399]: pam_unix(cron:session): session closed for user root
+Dec 14 10:57:46 srv-fb54487c sshd[230402]: Invalid user fud from 203.0.113.41 port 37624
+Dec 14 10:57:46 srv-fb54487c sshd[230402]: Received disconnect from 203.0.113.41 port 37624:11:  [preauth]
+Dec 14 10:57:46 srv-fb54487c sshd[230402]: Disconnected from invalid user fud 203.0.113.41 port 37624 [preauth]
+Dec 14 11:00:01 srv-fb54487c CRON[230404]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:00:01 srv-fb54487c CRON[230404]: pam_unix(cron:session): session closed for user root
+Dec 14 11:03:44 srv-fb54487c sshd[230448]: Connection closed by authenticating user root 192.0.2.120 port 33228 [preauth]
+Dec 14 11:05:01 srv-fb54487c CRON[230451]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:05:01 srv-fb54487c CRON[230451]: pam_unix(cron:session): session closed for user root
+Dec 14 11:05:09 srv-fb54487c sshd[230454]: Connection closed by authenticating user root 192.0.2.50 port 51328 [preauth]
+Dec 14 11:10:01 srv-fb54487c CRON[230456]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:10:01 srv-fb54487c CRON[230456]: pam_unix(cron:session): session closed for user root
+Dec 14 11:15:01 srv-fb54487c CRON[230504]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:15:01 srv-fb54487c CRON[230504]: pam_unix(cron:session): session closed for user root
+Dec 14 11:17:01 srv-fb54487c CRON[230508]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:17:01 srv-fb54487c CRON[230508]: pam_unix(cron:session): session closed for user root
+Dec 14 11:20:01 srv-fb54487c CRON[230516]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:20:02 srv-fb54487c CRON[230516]: pam_unix(cron:session): session closed for user root
+Dec 14 11:25:01 srv-fb54487c CRON[230560]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:25:01 srv-fb54487c CRON[230560]: pam_unix(cron:session): session closed for user root
+Dec 14 11:30:01 srv-fb54487c CRON[230564]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:30:01 srv-fb54487c CRON[230564]: pam_unix(cron:session): session closed for user root
+Dec 14 11:35:01 srv-fb54487c CRON[230607]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:35:01 srv-fb54487c CRON[230607]: pam_unix(cron:session): session closed for user root
+Dec 14 11:40:01 srv-fb54487c CRON[230611]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:40:01 srv-fb54487c CRON[230611]: pam_unix(cron:session): session closed for user root
+Dec 14 11:45:01 srv-fb54487c CRON[230656]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:45:01 srv-fb54487c CRON[230656]: pam_unix(cron:session): session closed for user root
+Dec 14 11:46:00 srv-fb54487c sshd[230661]: Invalid user sqwei from 192.0.2.80 port 36892
+Dec 14 11:46:00 srv-fb54487c sshd[230661]: Received disconnect from 192.0.2.80 port 36892:11:  [preauth]
+Dec 14 11:46:00 srv-fb54487c sshd[230661]: Disconnected from invalid user sqwei 192.0.2.80 port 36892 [preauth]
+Dec 14 11:50:01 srv-fb54487c CRON[230678]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:50:01 srv-fb54487c CRON[230678]: pam_unix(cron:session): session closed for user root
+Dec 14 11:52:12 srv-fb54487c sshd[230723]: Connection closed by authenticating user root 192.0.2.50 port 53986 [preauth]
+Dec 14 11:53:57 srv-fb54487c sshd[230726]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 11:53:57 srv-fb54487c sshd[230726]: Connection closed by 192.0.2.57 port 9846
+Dec 14 11:54:22 srv-fb54487c sshd[230727]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 11:54:22 srv-fb54487c sshd[230727]: Connection closed by 192.0.2.57 port 10323
+Dec 14 11:55:01 srv-fb54487c CRON[230729]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 11:55:01 srv-fb54487c CRON[230729]: pam_unix(cron:session): session closed for user root
+Dec 14 11:55:23 srv-fb54487c sshd[230732]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 11:55:23 srv-fb54487c sshd[230732]: Connection closed by 203.0.113.47 port 53976
+Dec 14 12:00:01 srv-fb54487c sshd[230733]: Invalid user test from 192.0.2.50 port 38998
+Dec 14 12:00:01 srv-fb54487c CRON[230735]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:00:01 srv-fb54487c sshd[230733]: Connection closed by invalid user test 192.0.2.50 port 38998 [preauth]
+Dec 14 12:00:01 srv-fb54487c CRON[230735]: pam_unix(cron:session): session closed for user root
+Dec 14 12:05:01 srv-fb54487c CRON[230779]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:05:01 srv-fb54487c CRON[230779]: pam_unix(cron:session): session closed for user root
+Dec 14 12:07:49 srv-fb54487c sshd[230783]: Connection closed by authenticating user root 192.0.2.50 port 50158 [preauth]
+Dec 14 12:07:50 srv-fb54487c sshd[230785]: Connection closed by authenticating user root 192.0.2.50 port 37480 [preauth]
+Dec 14 12:10:01 srv-fb54487c CRON[230787]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:10:01 srv-fb54487c CRON[230787]: pam_unix(cron:session): session closed for user root
+Dec 14 12:15:01 srv-fb54487c CRON[230837]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:15:01 srv-fb54487c CRON[230837]: pam_unix(cron:session): session closed for user root
+Dec 14 12:17:01 srv-fb54487c CRON[230840]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:17:01 srv-fb54487c CRON[230840]: pam_unix(cron:session): session closed for user root
+Dec 14 12:20:01 srv-fb54487c CRON[230846]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:20:02 srv-fb54487c CRON[230846]: pam_unix(cron:session): session closed for user root
+Dec 14 12:24:21 srv-fb54487c sshd[230893]: Connection closed by 198.51.100.27 port 48394 [preauth]
+Dec 14 12:25:01 srv-fb54487c CRON[230895]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:25:01 srv-fb54487c CRON[230895]: pam_unix(cron:session): session closed for user root
+Dec 14 12:30:01 srv-fb54487c CRON[230899]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:30:01 srv-fb54487c CRON[230899]: pam_unix(cron:session): session closed for user root
+Dec 14 12:31:17 srv-fb54487c sshd[230941]: Connection closed by authenticating user root 192.0.2.50 port 46804 [preauth]
+Dec 14 12:35:01 srv-fb54487c CRON[230959]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:35:01 srv-fb54487c CRON[230959]: pam_unix(cron:session): session closed for user root
+Dec 14 12:40:01 srv-fb54487c CRON[230965]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:40:01 srv-fb54487c CRON[230965]: pam_unix(cron:session): session closed for user root
+Dec 14 12:45:01 srv-fb54487c CRON[231008]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:45:01 srv-fb54487c CRON[231008]: pam_unix(cron:session): session closed for user root
+Dec 14 12:47:05 srv-fb54487c sshd[231029]: Invalid user abe from 192.0.2.50 port 38546
+Dec 14 12:47:05 srv-fb54487c sshd[231029]: Connection closed by invalid user abe 192.0.2.50 port 38546 [preauth]
+Dec 14 12:50:01 srv-fb54487c CRON[231031]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:50:01 srv-fb54487c CRON[231031]: pam_unix(cron:session): session closed for user root
+Dec 14 12:55:00 srv-fb54487c sshd[231076]: Connection closed by authenticating user root 192.0.2.50 port 35856 [preauth]
+Dec 14 12:55:01 srv-fb54487c CRON[231080]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 12:55:01 srv-fb54487c CRON[231080]: pam_unix(cron:session): session closed for user root
+Dec 14 12:55:02 srv-fb54487c sshd[231078]: Connection closed by authenticating user root 192.0.2.50 port 35858 [preauth]
+Dec 14 13:00:01 srv-fb54487c CRON[231086]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:00:01 srv-fb54487c CRON[231086]: pam_unix(cron:session): session closed for user root
+Dec 14 13:05:01 srv-fb54487c CRON[231146]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:05:01 srv-fb54487c CRON[231146]: pam_unix(cron:session): session closed for user root
+Dec 14 13:10:01 srv-fb54487c CRON[231152]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:10:01 srv-fb54487c CRON[231152]: pam_unix(cron:session): session closed for user root
+Dec 14 13:15:01 srv-fb54487c CRON[231201]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:15:01 srv-fb54487c CRON[231201]: pam_unix(cron:session): session closed for user root
+Dec 14 13:17:01 srv-fb54487c CRON[231205]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:17:01 srv-fb54487c CRON[231205]: pam_unix(cron:session): session closed for user root
+Dec 14 13:20:01 srv-fb54487c CRON[231211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:20:02 srv-fb54487c CRON[231211]: pam_unix(cron:session): session closed for user root
+Dec 14 13:22:53 srv-fb54487c sshd[231258]: Received disconnect from 192.0.2.197 port 40206:11:  [preauth]
+Dec 14 13:22:53 srv-fb54487c sshd[231258]: Disconnected from authenticating user root 192.0.2.197 port 40206 [preauth]
+Dec 14 13:25:01 srv-fb54487c CRON[231260]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:25:01 srv-fb54487c CRON[231260]: pam_unix(cron:session): session closed for user root
+Dec 14 13:30:01 srv-fb54487c CRON[231264]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:30:01 srv-fb54487c CRON[231264]: pam_unix(cron:session): session closed for user root
+Dec 14 13:35:01 srv-fb54487c CRON[231307]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:35:01 srv-fb54487c CRON[231307]: pam_unix(cron:session): session closed for user root
+Dec 14 13:40:01 srv-fb54487c CRON[231311]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:40:01 srv-fb54487c CRON[231311]: pam_unix(cron:session): session closed for user root
+Dec 14 13:45:01 srv-fb54487c CRON[231356]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:45:01 srv-fb54487c CRON[231356]: pam_unix(cron:session): session closed for user root
+Dec 14 13:45:30 srv-fb54487c sshd[231359]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:45:30 srv-fb54487c sshd[231359]: Connection closed by 198.51.100.228 port 64124
+Dec 14 13:45:41 srv-fb54487c sshd[231361]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:45:41 srv-fb54487c sshd[231361]: Connection closed by 198.51.100.228 port 54434
+Dec 14 13:48:28 srv-fb54487c sshd[231365]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:48:28 srv-fb54487c sshd[231365]: Connection closed by 198.51.100.170 port 53830
+Dec 14 13:48:28 srv-fb54487c sshd[231366]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:48:28 srv-fb54487c sshd[231366]: Connection closed by 198.51.100.170 port 54236
+Dec 14 13:50:01 srv-fb54487c CRON[231367]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:50:01 srv-fb54487c CRON[231367]: pam_unix(cron:session): session closed for user root
+Dec 14 13:51:35 srv-fb54487c sshd[231411]: Connection closed by authenticating user root 192.0.2.225 port 46406 [preauth]
+Dec 14 13:51:36 srv-fb54487c sshd[231413]: Connection closed by authenticating user root 192.0.2.225 port 46420 [preauth]
+Dec 14 13:55:01 srv-fb54487c CRON[231416]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 13:55:01 srv-fb54487c CRON[231416]: pam_unix(cron:session): session closed for user root
+Dec 14 13:57:06 srv-fb54487c sshd[231420]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 13:57:06 srv-fb54487c sshd[231420]: Connection closed by 192.0.2.114 port 54228
+Dec 14 13:58:18 srv-fb54487c sshd[231421]: Connection closed by authenticating user root 192.0.2.50 port 37602 [preauth]
+Dec 14 14:00:01 srv-fb54487c CRON[231424]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:00:01 srv-fb54487c CRON[231424]: pam_unix(cron:session): session closed for user root
+Dec 14 14:05:01 srv-fb54487c CRON[231469]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:05:01 srv-fb54487c CRON[231469]: pam_unix(cron:session): session closed for user root
+Dec 14 14:10:01 srv-fb54487c CRON[231472]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:10:01 srv-fb54487c CRON[231472]: pam_unix(cron:session): session closed for user root
+Dec 14 14:15:01 srv-fb54487c CRON[231524]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:15:01 srv-fb54487c CRON[231524]: pam_unix(cron:session): session closed for user root
+Dec 14 14:17:01 srv-fb54487c CRON[231527]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:17:01 srv-fb54487c CRON[231527]: pam_unix(cron:session): session closed for user root
+Dec 14 14:20:01 srv-fb54487c CRON[231533]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:20:02 srv-fb54487c CRON[231533]: pam_unix(cron:session): session closed for user root
+Dec 14 14:24:53 srv-fb54487c sshd[231581]: Connection closed by authenticating user root 192.0.2.225 port 50934 [preauth]
+Dec 14 14:25:01 srv-fb54487c CRON[231583]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:25:01 srv-fb54487c CRON[231583]: pam_unix(cron:session): session closed for user root
+Dec 14 14:30:01 srv-fb54487c CRON[231587]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:30:01 srv-fb54487c CRON[231587]: pam_unix(cron:session): session closed for user root
+Dec 14 14:35:01 srv-fb54487c CRON[231631]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:35:01 srv-fb54487c CRON[231631]: pam_unix(cron:session): session closed for user root
+Dec 14 14:38:55 srv-fb54487c sshd[231634]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 14:38:55 srv-fb54487c sshd[231634]: Connection closed by 203.0.113.169 port 44334
+Dec 14 14:40:01 srv-fb54487c CRON[231636]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:40:01 srv-fb54487c CRON[231636]: pam_unix(cron:session): session closed for user root
+Dec 14 14:40:11 srv-fb54487c sshd[231680]: Invalid user steam from 192.0.2.225 port 45544
+Dec 14 14:40:11 srv-fb54487c sshd[231680]: Connection closed by invalid user steam 192.0.2.225 port 45544 [preauth]
+Dec 14 14:40:54 srv-fb54487c sshd[231682]: Invalid user hy from 203.0.113.41 port 55052
+Dec 14 14:40:54 srv-fb54487c sshd[231682]: Received disconnect from 203.0.113.41 port 55052:11:  [preauth]
+Dec 14 14:40:54 srv-fb54487c sshd[231682]: Disconnected from invalid user hy 203.0.113.41 port 55052 [preauth]
+Dec 14 14:41:22 srv-fb54487c sshd[231684]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 14:41:22 srv-fb54487c sshd[231684]: Connection closed by 203.0.113.169 port 54402
+Dec 14 14:45:01 srv-fb54487c CRON[231686]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:45:01 srv-fb54487c CRON[231686]: pam_unix(cron:session): session closed for user root
+Dec 14 14:47:12 srv-fb54487c sshd[231692]: Connection closed by authenticating user root 192.0.2.225 port 56588 [preauth]
+Dec 14 14:50:01 srv-fb54487c CRON[231694]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:50:01 srv-fb54487c CRON[231694]: pam_unix(cron:session): session closed for user root
+Dec 14 14:55:01 srv-fb54487c CRON[231739]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 14:55:01 srv-fb54487c CRON[231739]: pam_unix(cron:session): session closed for user root
+Dec 14 14:58:15 srv-fb54487c sshd[231744]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 14:58:15 srv-fb54487c sshd[231744]: Connection closed by 203.0.113.185 port 26390
+Dec 14 15:00:01 srv-fb54487c CRON[231761]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:00:01 srv-fb54487c CRON[231761]: pam_unix(cron:session): session closed for user root
+Dec 14 15:05:01 srv-fb54487c CRON[231807]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:05:01 srv-fb54487c CRON[231807]: pam_unix(cron:session): session closed for user root
+Dec 14 15:10:01 srv-fb54487c CRON[231815]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:10:01 srv-fb54487c CRON[231815]: pam_unix(cron:session): session closed for user root
+Dec 14 15:13:47 srv-fb54487c sshd[231859]: Invalid user lx from 192.0.2.80 port 45694
+Dec 14 15:13:48 srv-fb54487c sshd[231859]: Received disconnect from 192.0.2.80 port 45694:11:  [preauth]
+Dec 14 15:13:48 srv-fb54487c sshd[231859]: Disconnected from invalid user lx 192.0.2.80 port 45694 [preauth]
+Dec 14 15:15:01 srv-fb54487c CRON[231866]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:15:01 srv-fb54487c CRON[231866]: pam_unix(cron:session): session closed for user root
+Dec 14 15:17:01 srv-fb54487c CRON[231870]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:17:01 srv-fb54487c CRON[231870]: pam_unix(cron:session): session closed for user root
+Dec 14 15:17:45 srv-fb54487c sshd[231874]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 15:17:45 srv-fb54487c sshd[231874]: Connection closed by 203.0.113.161 port 46916
+Dec 14 15:20:01 srv-fb54487c CRON[231879]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:20:02 srv-fb54487c CRON[231879]: pam_unix(cron:session): session closed for user root
+Dec 14 15:25:01 srv-fb54487c CRON[231924]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:25:01 srv-fb54487c CRON[231924]: pam_unix(cron:session): session closed for user root
+Dec 14 15:30:01 srv-fb54487c CRON[231930]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:30:01 srv-fb54487c CRON[231930]: pam_unix(cron:session): session closed for user root
+Dec 14 15:35:01 srv-fb54487c CRON[231973]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:35:01 srv-fb54487c CRON[231973]: pam_unix(cron:session): session closed for user root
+Dec 14 15:36:18 srv-fb54487c sshd[231976]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 15:36:18 srv-fb54487c sshd[231976]: Connection closed by 192.0.2.227 port 51494
+Dec 14 15:40:00 srv-fb54487c sshd[231977]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 15:40:00 srv-fb54487c sshd[231977]: Connection closed by 192.0.2.227 port 53206
+Dec 14 15:40:01 srv-fb54487c CRON[231978]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:40:01 srv-fb54487c CRON[231978]: pam_unix(cron:session): session closed for user root
+Dec 14 15:45:01 srv-fb54487c CRON[232022]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:45:01 srv-fb54487c CRON[232022]: pam_unix(cron:session): session closed for user root
+Dec 14 15:45:11 srv-fb54487c sshd[232026]: Invalid user  from 203.0.113.192 port 34237
+Dec 14 15:45:15 srv-fb54487c sshd[232026]: Connection closed by invalid user  203.0.113.192 port 34237 [preauth]
+Dec 14 15:50:01 srv-fb54487c CRON[232030]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:50:01 srv-fb54487c CRON[232030]: pam_unix(cron:session): session closed for user root
+Dec 14 15:55:01 srv-fb54487c CRON[232073]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 15:55:01 srv-fb54487c CRON[232073]: pam_unix(cron:session): session closed for user root
+Dec 14 15:56:06 srv-fb54487c sshd[232091]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 15:56:06 srv-fb54487c sshd[232091]: Connection closed by 198.51.100.178 port 44340
+Dec 14 15:57:42 srv-fb54487c sshd[232092]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 15:57:42 srv-fb54487c sshd[232092]: Connection closed by 198.51.100.178 port 42690
+Dec 14 16:00:01 srv-fb54487c CRON[232093]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:00:01 srv-fb54487c CRON[232093]: pam_unix(cron:session): session closed for user root
+Dec 14 16:05:01 srv-fb54487c CRON[232187]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:05:01 srv-fb54487c CRON[232187]: pam_unix(cron:session): session closed for user root
+Dec 14 16:10:01 srv-fb54487c CRON[232190]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:10:01 srv-fb54487c CRON[232190]: pam_unix(cron:session): session closed for user root
+Dec 14 16:15:01 srv-fb54487c CRON[232238]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:15:01 srv-fb54487c CRON[232238]: pam_unix(cron:session): session closed for user root
+Dec 14 16:17:01 srv-fb54487c CRON[232242]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:17:01 srv-fb54487c CRON[232242]: pam_unix(cron:session): session closed for user root
+Dec 14 16:20:01 srv-fb54487c CRON[232248]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:20:02 srv-fb54487c CRON[232248]: pam_unix(cron:session): session closed for user root
+Dec 14 16:22:35 srv-fb54487c sshd[232295]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 16:22:35 srv-fb54487c sshd[232295]: Connection closed by 203.0.113.30 port 65105
+Dec 14 16:25:01 srv-fb54487c CRON[232297]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:25:01 srv-fb54487c CRON[232297]: pam_unix(cron:session): session closed for user root
+Dec 14 16:30:01 srv-fb54487c CRON[232336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:30:01 srv-fb54487c CRON[232336]: pam_unix(cron:session): session closed for user root
+Dec 14 16:35:01 srv-fb54487c CRON[232379]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:35:01 srv-fb54487c CRON[232379]: pam_unix(cron:session): session closed for user root
+Dec 14 16:35:38 srv-fb54487c sshd[232382]: Connection closed by 203.0.113.13 port 49450 [preauth]
+Dec 14 16:40:01 srv-fb54487c CRON[232385]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:40:01 srv-fb54487c CRON[232385]: pam_unix(cron:session): session closed for user root
+Dec 14 16:45:01 srv-fb54487c CRON[232428]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:45:01 srv-fb54487c CRON[232428]: pam_unix(cron:session): session closed for user root
+Dec 14 16:46:54 srv-fb54487c sshd[232437]: Invalid user git from 192.0.2.206 port 40248
+Dec 14 16:46:54 srv-fb54487c sshd[232437]: Connection closed by invalid user git 192.0.2.206 port 40248 [preauth]
+Dec 14 16:50:01 srv-fb54487c CRON[232456]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:50:01 srv-fb54487c CRON[232456]: pam_unix(cron:session): session closed for user root
+Dec 14 16:55:01 srv-fb54487c CRON[232506]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 16:55:01 srv-fb54487c CRON[232506]: pam_unix(cron:session): session closed for user root
+Dec 14 16:55:23 srv-fb54487c sshd[232510]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 16:55:23 srv-fb54487c sshd[232510]: Connection closed by 192.0.2.208 port 31877
+Dec 14 16:55:38 srv-fb54487c sshd[232511]: Connection closed by authenticating user root 192.0.2.206 port 44325 [preauth]
+Dec 14 17:00:01 srv-fb54487c CRON[232513]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:00:01 srv-fb54487c CRON[232513]: pam_unix(cron:session): session closed for user root
+Dec 14 17:03:37 srv-fb54487c sshd[232556]: Invalid user developer from 192.0.2.206 port 45507
+Dec 14 17:03:40 srv-fb54487c sshd[232556]: Connection closed by invalid user developer 192.0.2.206 port 45507 [preauth]
+Dec 14 17:05:01 srv-fb54487c CRON[232559]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:05:01 srv-fb54487c CRON[232559]: pam_unix(cron:session): session closed for user root
+Dec 14 17:10:01 srv-fb54487c CRON[232562]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:10:01 srv-fb54487c CRON[232562]: pam_unix(cron:session): session closed for user root
+Dec 14 17:15:01 srv-fb54487c CRON[232611]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:15:01 srv-fb54487c CRON[232611]: pam_unix(cron:session): session closed for user root
+Dec 14 17:17:01 srv-fb54487c CRON[232615]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:17:01 srv-fb54487c CRON[232615]: pam_unix(cron:session): session closed for user root
+Dec 14 17:18:18 srv-fb54487c sshd[232618]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 17:18:18 srv-fb54487c sshd[232618]: Connection reset by 203.0.113.63 port 53927
+Dec 14 17:20:01 srv-fb54487c CRON[232621]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:20:02 srv-fb54487c CRON[232621]: pam_unix(cron:session): session closed for user root
+Dec 14 17:20:15 srv-fb54487c sshd[232664]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 17:20:15 srv-fb54487c sshd[232664]: Connection reset by 203.0.113.63 port 4332
+Dec 14 17:20:46 srv-fb54487c sshd[232665]: Connection closed by 198.51.100.56 port 49486 [preauth]
+Dec 14 17:22:21 srv-fb54487c sshd[232670]: Received disconnect from 192.0.2.245 port 40208:11: Bye Bye [preauth]
+Dec 14 17:22:21 srv-fb54487c sshd[232670]: Disconnected from authenticating user root 192.0.2.245 port 40208 [preauth]
+Dec 14 17:25:01 srv-fb54487c CRON[232673]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:25:01 srv-fb54487c CRON[232673]: pam_unix(cron:session): session closed for user root
+Dec 14 17:25:50 srv-fb54487c sshd[232677]: Connection closed by authenticating user root 192.0.2.206 port 42583 [preauth]
+Dec 14 17:28:08 srv-fb54487c sshd[232679]: Connection closed by 198.51.100.101 port 52682 [preauth]
+Dec 14 17:30:01 srv-fb54487c CRON[232681]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:30:01 srv-fb54487c CRON[232681]: pam_unix(cron:session): session closed for user root
+Dec 14 17:30:37 srv-fb54487c sshd[232722]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 17:30:37 srv-fb54487c sshd[232722]: Connection closed by 203.0.113.23 port 53244
+Dec 14 17:31:12 srv-fb54487c sshd[232724]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 17:31:12 srv-fb54487c sshd[232724]: Connection closed by 203.0.113.23 port 45730
+Dec 14 17:33:37 srv-fb54487c sshd[232726]: Invalid user admin from 192.0.2.206 port 43469
+Dec 14 17:33:38 srv-fb54487c sshd[232726]: Connection closed by invalid user admin 192.0.2.206 port 43469 [preauth]
+Dec 14 17:35:01 srv-fb54487c CRON[232729]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:35:01 srv-fb54487c CRON[232729]: pam_unix(cron:session): session closed for user root
+Dec 14 17:35:24 srv-fb54487c sshd[232732]: Received disconnect from 192.0.2.245 port 39276:11: Bye Bye [preauth]
+Dec 14 17:35:24 srv-fb54487c sshd[232732]: Disconnected from authenticating user root 192.0.2.245 port 39276 [preauth]
+Dec 14 17:38:40 srv-fb54487c sshd[232735]: Received disconnect from 192.0.2.245 port 55714:11: Bye Bye [preauth]
+Dec 14 17:38:40 srv-fb54487c sshd[232735]: Disconnected from authenticating user root 192.0.2.245 port 55714 [preauth]
+Dec 14 17:40:01 srv-fb54487c CRON[232737]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:40:01 srv-fb54487c CRON[232737]: pam_unix(cron:session): session closed for user root
+Dec 14 17:41:51 srv-fb54487c sshd[232780]: Received disconnect from 192.0.2.245 port 44084:11: Bye Bye [preauth]
+Dec 14 17:41:51 srv-fb54487c sshd[232780]: Disconnected from authenticating user root 192.0.2.245 port 44084 [preauth]
+Dec 14 17:45:01 srv-fb54487c CRON[232783]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:45:01 srv-fb54487c CRON[232783]: pam_unix(cron:session): session closed for user root
+Dec 14 17:48:00 srv-fb54487c sshd[232803]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 17:48:00 srv-fb54487c sshd[232803]: Connection reset by 192.0.2.206 port 60686
+Dec 14 17:50:01 srv-fb54487c CRON[232804]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:50:01 srv-fb54487c CRON[232804]: pam_unix(cron:session): session closed for user root
+Dec 14 17:50:05 srv-fb54487c sshd[232846]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 17:50:05 srv-fb54487c sshd[232846]: Connection closed by 203.0.113.241 port 37536
+Dec 14 17:50:42 srv-fb54487c sshd[232847]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 17:50:42 srv-fb54487c sshd[232847]: Connection closed by 203.0.113.241 port 9003
+Dec 14 17:51:27 srv-fb54487c sshd[232849]: Received disconnect from 192.0.2.245 port 38182:11: Bye Bye [preauth]
+Dec 14 17:51:27 srv-fb54487c sshd[232849]: Disconnected from authenticating user root 192.0.2.245 port 38182 [preauth]
+Dec 14 17:55:01 srv-fb54487c CRON[232867]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 17:55:01 srv-fb54487c CRON[232867]: pam_unix(cron:session): session closed for user root
+Dec 14 17:56:41 srv-fb54487c sshd[232865]: Connection closed by 203.0.113.199 port 39684 [preauth]
+Dec 14 17:57:53 srv-fb54487c sshd[232876]: Received disconnect from 192.0.2.245 port 53070:11: Bye Bye [preauth]
+Dec 14 17:57:53 srv-fb54487c sshd[232876]: Disconnected from authenticating user root 192.0.2.245 port 53070 [preauth]
+Dec 14 18:00:01 srv-fb54487c CRON[232878]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:00:01 srv-fb54487c CRON[232878]: pam_unix(cron:session): session closed for user root
+Dec 14 18:05:01 srv-fb54487c CRON[232924]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:05:01 srv-fb54487c CRON[232924]: pam_unix(cron:session): session closed for user root
+Dec 14 18:10:01 srv-fb54487c CRON[232928]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:10:01 srv-fb54487c CRON[232928]: pam_unix(cron:session): session closed for user root
+Dec 14 18:15:01 srv-fb54487c CRON[232979]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:15:01 srv-fb54487c CRON[232979]: pam_unix(cron:session): session closed for user root
+Dec 14 18:17:01 srv-fb54487c CRON[232982]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:17:01 srv-fb54487c CRON[232982]: pam_unix(cron:session): session closed for user root
+Dec 14 18:20:01 srv-fb54487c CRON[232987]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:20:02 srv-fb54487c CRON[232987]: pam_unix(cron:session): session closed for user root
+Dec 14 18:25:01 srv-fb54487c CRON[233035]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:25:01 srv-fb54487c CRON[233035]: pam_unix(cron:session): session closed for user root
+Dec 14 18:25:39 srv-fb54487c sshd[233039]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 18:25:39 srv-fb54487c sshd[233039]: Connection closed by 192.0.2.109 port 42222
+Dec 14 18:26:12 srv-fb54487c sshd[233040]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 18:26:12 srv-fb54487c sshd[233040]: Connection closed by 192.0.2.109 port 47081
+Dec 14 18:30:01 srv-fb54487c CRON[233041]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:30:01 srv-fb54487c CRON[233041]: pam_unix(cron:session): session closed for user root
+Dec 14 18:33:18 srv-fb54487c sshd[233084]: Connection closed by 203.0.113.106 port 41460 [preauth]
+Dec 14 18:33:18 srv-fb54487c sshd[233086]: error: kex_exchange_identification: client sent invalid protocol identifier "MGLNDD_198.51.100.90_22"
+Dec 14 18:33:18 srv-fb54487c sshd[233086]: banner exchange: Connection from 203.0.113.106 port 41466: invalid format
+Dec 14 18:35:01 srv-fb54487c CRON[233087]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:35:01 srv-fb54487c CRON[233087]: pam_unix(cron:session): session closed for user root
+Dec 14 18:40:01 srv-fb54487c CRON[233091]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:40:01 srv-fb54487c CRON[233091]: pam_unix(cron:session): session closed for user root
+Dec 14 18:41:55 srv-fb54487c sshd[233133]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 18:41:55 srv-fb54487c sshd[233133]: Connection reset by 192.0.2.80 port 56272
+Dec 14 18:45:01 srv-fb54487c CRON[233135]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:45:01 srv-fb54487c CRON[233135]: pam_unix(cron:session): session closed for user root
+Dec 14 18:50:01 srv-fb54487c CRON[233138]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:50:01 srv-fb54487c CRON[233138]: pam_unix(cron:session): session closed for user root
+Dec 14 18:55:01 srv-fb54487c CRON[233196]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 18:55:01 srv-fb54487c CRON[233196]: pam_unix(cron:session): session closed for user root
+Dec 14 19:00:01 srv-fb54487c CRON[233202]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:00:01 srv-fb54487c CRON[233202]: pam_unix(cron:session): session closed for user root
+Dec 14 19:05:01 srv-fb54487c CRON[233247]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:05:01 srv-fb54487c CRON[233247]: pam_unix(cron:session): session closed for user root
+Dec 14 19:10:01 srv-fb54487c CRON[233250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:10:01 srv-fb54487c CRON[233250]: pam_unix(cron:session): session closed for user root
+Dec 14 19:15:01 srv-fb54487c CRON[233299]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:15:01 srv-fb54487c CRON[233299]: pam_unix(cron:session): session closed for user root
+Dec 14 19:17:01 srv-fb54487c CRON[233303]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:17:01 srv-fb54487c CRON[233303]: pam_unix(cron:session): session closed for user root
+Dec 14 19:18:42 srv-fb54487c sshd[233306]: Connection closed by authenticating user root 198.51.100.183 port 33306 [preauth]
+Dec 14 19:20:01 srv-fb54487c CRON[233310]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:20:02 srv-fb54487c CRON[233310]: pam_unix(cron:session): session closed for user root
+Dec 14 19:25:01 srv-fb54487c CRON[233356]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:25:01 srv-fb54487c CRON[233356]: pam_unix(cron:session): session closed for user root
+Dec 14 19:27:47 srv-fb54487c sshd[233361]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 19:27:47 srv-fb54487c sshd[233361]: Connection closed by 192.0.2.118 port 34194
+Dec 14 19:27:52 srv-fb54487c sshd[233362]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 19:27:52 srv-fb54487c sshd[233362]: Connection closed by 192.0.2.118 port 33254
+Dec 14 19:30:01 srv-fb54487c CRON[233363]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:30:01 srv-fb54487c CRON[233363]: pam_unix(cron:session): session closed for user root
+Dec 14 19:35:01 srv-fb54487c CRON[233407]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:35:01 srv-fb54487c CRON[233407]: pam_unix(cron:session): session closed for user root
+Dec 14 19:40:01 srv-fb54487c CRON[233410]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:40:01 srv-fb54487c CRON[233410]: pam_unix(cron:session): session closed for user root
+Dec 14 19:45:01 srv-fb54487c CRON[233455]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:45:01 srv-fb54487c CRON[233455]: pam_unix(cron:session): session closed for user root
+Dec 14 19:50:01 srv-fb54487c CRON[233461]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:50:01 srv-fb54487c CRON[233461]: pam_unix(cron:session): session closed for user root
+Dec 14 19:55:01 srv-fb54487c sshd[233506]: Invalid user hotwallet from 203.0.113.41 port 39506
+Dec 14 19:55:01 srv-fb54487c sshd[233506]: Received disconnect from 203.0.113.41 port 39506:11:  [preauth]
+Dec 14 19:55:01 srv-fb54487c sshd[233506]: Disconnected from invalid user hotwallet 203.0.113.41 port 39506 [preauth]
+Dec 14 19:55:01 srv-fb54487c CRON[233508]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 19:55:01 srv-fb54487c CRON[233508]: pam_unix(cron:session): session closed for user root
+Dec 14 19:56:55 srv-fb54487c sshd[233527]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 19:56:55 srv-fb54487c sshd[233527]: Connection closed by 192.0.2.59 port 55446
+Dec 14 19:57:39 srv-fb54487c sshd[233528]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 19:57:39 srv-fb54487c sshd[233528]: Connection closed by 192.0.2.59 port 53218
+Dec 14 20:00:01 srv-fb54487c CRON[233529]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:00:01 srv-fb54487c CRON[233529]: pam_unix(cron:session): session closed for user root
+Dec 14 20:01:23 srv-fb54487c sshd[233571]: Connection closed by authenticating user root 198.51.100.183 port 60858 [preauth]
+Dec 14 20:05:01 srv-fb54487c CRON[233578]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:05:01 srv-fb54487c CRON[233578]: pam_unix(cron:session): session closed for user root
+Dec 14 20:10:01 srv-fb54487c CRON[233581]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:10:01 srv-fb54487c CRON[233581]: pam_unix(cron:session): session closed for user root
+Dec 14 20:15:01 srv-fb54487c CRON[233630]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:15:01 srv-fb54487c CRON[233630]: pam_unix(cron:session): session closed for user root
+Dec 14 20:17:01 srv-fb54487c CRON[233633]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:17:01 srv-fb54487c CRON[233633]: pam_unix(cron:session): session closed for user root
+Dec 14 20:20:01 srv-fb54487c CRON[233639]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:20:02 srv-fb54487c CRON[233639]: pam_unix(cron:session): session closed for user root
+Dec 14 20:21:18 srv-fb54487c sshd[233684]: Invalid user steam from 198.51.100.183 port 40666
+Dec 14 20:21:18 srv-fb54487c sshd[233684]: Connection closed by invalid user steam 198.51.100.183 port 40666 [preauth]
+Dec 14 20:23:14 srv-fb54487c sshd[233689]: Invalid user deploy from 203.0.113.226 port 43472
+Dec 14 20:23:14 srv-fb54487c sshd[233689]: Connection closed by invalid user deploy 203.0.113.226 port 43472 [preauth]
+Dec 14 20:24:13 srv-fb54487c sshd[233693]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 20:24:13 srv-fb54487c sshd[233693]: Connection reset by 192.0.2.145 port 29069
+Dec 14 20:25:01 srv-fb54487c CRON[233695]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:25:01 srv-fb54487c CRON[233695]: pam_unix(cron:session): session closed for user root
+Dec 14 20:30:01 srv-fb54487c CRON[233699]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:30:01 srv-fb54487c CRON[233699]: pam_unix(cron:session): session closed for user root
+Dec 14 20:35:01 srv-fb54487c CRON[233742]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:35:01 srv-fb54487c CRON[233742]: pam_unix(cron:session): session closed for user root
+Dec 14 20:39:53 srv-fb54487c sshd[233746]: Connection closed by authenticating user root 198.51.100.183 port 56930 [preauth]
+Dec 14 20:40:01 srv-fb54487c CRON[233748]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:40:01 srv-fb54487c CRON[233748]: pam_unix(cron:session): session closed for user root
+Dec 14 20:44:00 srv-fb54487c sshd[233791]: Received disconnect from 198.51.100.203 port 58378:11: Bye Bye [preauth]
+Dec 14 20:44:00 srv-fb54487c sshd[233791]: Disconnected from authenticating user root 198.51.100.203 port 58378 [preauth]
+Dec 14 20:45:01 srv-fb54487c CRON[233794]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:45:01 srv-fb54487c CRON[233794]: pam_unix(cron:session): session closed for user root
+Dec 14 20:50:01 srv-fb54487c CRON[233811]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:50:01 srv-fb54487c CRON[233811]: pam_unix(cron:session): session closed for user root
+Dec 14 20:55:01 srv-fb54487c CRON[233873]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 20:55:01 srv-fb54487c CRON[233873]: pam_unix(cron:session): session closed for user root
+Dec 14 20:59:08 srv-fb54487c sshd[233877]: Connection closed by authenticating user root 203.0.113.226 port 60236 [preauth]
+Dec 14 21:00:01 srv-fb54487c CRON[233880]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:00:01 srv-fb54487c CRON[233880]: pam_unix(cron:session): session closed for user root
+Dec 14 21:00:03 srv-fb54487c sshd[233922]: Received disconnect from 198.51.100.203 port 38054:11: Bye Bye [preauth]
+Dec 14 21:00:03 srv-fb54487c sshd[233922]: Disconnected from authenticating user root 198.51.100.203 port 38054 [preauth]
+Dec 14 21:03:46 srv-fb54487c sshd[233925]: Received disconnect from 198.51.100.203 port 50069:11: Bye Bye [preauth]
+Dec 14 21:03:46 srv-fb54487c sshd[233925]: Disconnected from authenticating user root 198.51.100.203 port 50069 [preauth]
+Dec 14 21:04:59 srv-fb54487c sshd[233927]: Connection closed by authenticating user root 198.51.100.183 port 56934 [preauth]
+Dec 14 21:05:01 srv-fb54487c CRON[233930]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:05:01 srv-fb54487c CRON[233930]: pam_unix(cron:session): session closed for user root
+Dec 14 21:07:54 srv-fb54487c sshd[233933]: Invalid user mailtest from 203.0.113.226 port 35564
+Dec 14 21:07:54 srv-fb54487c sshd[233933]: Connection closed by invalid user mailtest 203.0.113.226 port 35564 [preauth]
+Dec 14 21:10:01 srv-fb54487c CRON[233935]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:10:01 srv-fb54487c CRON[233935]: pam_unix(cron:session): session closed for user root
+Dec 14 21:15:01 srv-fb54487c CRON[233985]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:15:01 srv-fb54487c CRON[233985]: pam_unix(cron:session): session closed for user root
+Dec 14 21:17:01 srv-fb54487c CRON[233989]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:17:01 srv-fb54487c CRON[233989]: pam_unix(cron:session): session closed for user root
+Dec 14 21:19:50 srv-fb54487c sshd[233994]: Received disconnect from 198.51.100.203 port 48228:11: Bye Bye [preauth]
+Dec 14 21:19:50 srv-fb54487c sshd[233994]: Disconnected from authenticating user root 198.51.100.203 port 48228 [preauth]
+Dec 14 21:20:01 srv-fb54487c CRON[233997]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:20:02 srv-fb54487c CRON[233997]: pam_unix(cron:session): session closed for user root
+Dec 14 21:23:48 srv-fb54487c sshd[234066]: Received disconnect from 198.51.100.203 port 53291:11: Bye Bye [preauth]
+Dec 14 21:23:48 srv-fb54487c sshd[234066]: Disconnected from authenticating user root 198.51.100.203 port 53291 [preauth]
+Dec 14 21:24:54 srv-fb54487c sshd[234068]: Invalid user pzuser from 203.0.113.226 port 40400
+Dec 14 21:24:54 srv-fb54487c sshd[234068]: Connection closed by invalid user pzuser 203.0.113.226 port 40400 [preauth]
+Dec 14 21:25:01 srv-fb54487c CRON[234070]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:25:01 srv-fb54487c CRON[234070]: pam_unix(cron:session): session closed for user root
+Dec 14 21:30:01 srv-fb54487c CRON[234075]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:30:01 srv-fb54487c CRON[234075]: pam_unix(cron:session): session closed for user root
+Dec 14 21:33:14 srv-fb54487c sshd[234128]: Connection closed by authenticating user root 203.0.113.226 port 58364 [preauth]
+Dec 14 21:35:01 srv-fb54487c CRON[234132]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:35:01 srv-fb54487c CRON[234132]: pam_unix(cron:session): session closed for user root
+Dec 14 21:40:01 srv-fb54487c CRON[234149]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:40:01 srv-fb54487c CRON[234149]: pam_unix(cron:session): session closed for user root
+Dec 14 21:41:24 srv-fb54487c sshd[234194]: Invalid user ssm from 203.0.113.226 port 60190
+Dec 14 21:41:24 srv-fb54487c sshd[234194]: Connection closed by invalid user ssm 203.0.113.226 port 60190 [preauth]
+Dec 14 21:43:26 srv-fb54487c sshd[234196]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 21:43:26 srv-fb54487c sshd[234196]: Connection closed by 192.0.2.156 port 57068
+Dec 14 21:43:32 srv-fb54487c sshd[234200]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 21:43:32 srv-fb54487c sshd[234200]: Connection closed by 192.0.2.156 port 46462
+Dec 14 21:45:01 srv-fb54487c CRON[234202]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:45:01 srv-fb54487c CRON[234202]: pam_unix(cron:session): session closed for user root
+Dec 14 21:47:42 srv-fb54487c sshd[234206]: error: kex_exchange_identification: banner line contains invalid characters
+Dec 14 21:47:42 srv-fb54487c sshd[234206]: banner exchange: Connection from 192.0.2.169 port 48821: invalid format
+Dec 14 21:47:59 srv-fb54487c sshd[234207]: Connection closed by authenticating user root 203.0.113.136 port 49944 [preauth]
+Dec 14 21:48:00 srv-fb54487c sshd[234209]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 21:48:00 srv-fb54487c sshd[234209]: Connection closed by 192.0.2.179 port 41571
+Dec 14 21:48:51 srv-fb54487c sshd[234210]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 21:48:51 srv-fb54487c sshd[234210]: Connection reset by 192.0.2.179 port 36037
+Dec 14 21:50:01 srv-fb54487c CRON[234211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:50:01 srv-fb54487c CRON[234211]: pam_unix(cron:session): session closed for user root
+Dec 14 21:52:18 srv-fb54487c sshd[234255]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 21:52:18 srv-fb54487c sshd[234255]: Connection closed by 198.51.100.111 port 30230
+Dec 14 21:52:20 srv-fb54487c sshd[234256]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 21:52:20 srv-fb54487c sshd[234256]: Connection closed by 198.51.100.111 port 29300
+Dec 14 21:55:01 srv-fb54487c CRON[234258]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 21:55:01 srv-fb54487c CRON[234258]: pam_unix(cron:session): session closed for user root
+Dec 14 21:57:24 srv-fb54487c sshd[234262]: Invalid user nvidia from 203.0.113.226 port 36070
+Dec 14 21:57:24 srv-fb54487c sshd[234262]: Connection closed by invalid user nvidia 203.0.113.226 port 36070 [preauth]
+Dec 14 22:00:01 srv-fb54487c CRON[234264]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:00:01 srv-fb54487c CRON[234264]: pam_unix(cron:session): session closed for user root
+Dec 14 22:05:01 srv-fb54487c CRON[234322]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:05:01 srv-fb54487c CRON[234322]: pam_unix(cron:session): session closed for user root
+Dec 14 22:05:16 srv-fb54487c sshd[234325]: Connection closed by authenticating user root 203.0.113.226 port 41202 [preauth]
+Dec 14 22:05:16 srv-fb54487c sshd[234327]: Connection closed by authenticating user root 203.0.113.226 port 41208 [preauth]
+Dec 14 22:10:01 srv-fb54487c CRON[234332]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:10:01 srv-fb54487c CRON[234332]: pam_unix(cron:session): session closed for user root
+Dec 14 22:11:57 srv-fb54487c sshd[234375]: Invalid user gzh from 192.0.2.80 port 48734
+Dec 14 22:11:57 srv-fb54487c sshd[234375]: Received disconnect from 192.0.2.80 port 48734:11:  [preauth]
+Dec 14 22:11:57 srv-fb54487c sshd[234375]: Disconnected from invalid user gzh 192.0.2.80 port 48734 [preauth]
+Dec 14 22:13:00 srv-fb54487c sshd[234382]: Connection closed by authenticating user root 203.0.113.226 port 45232 [preauth]
+Dec 14 22:15:01 srv-fb54487c CRON[234385]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:15:01 srv-fb54487c CRON[234385]: pam_unix(cron:session): session closed for user root
+Dec 14 22:17:01 srv-fb54487c CRON[234388]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:17:01 srv-fb54487c CRON[234388]: pam_unix(cron:session): session closed for user root
+Dec 14 22:20:01 srv-fb54487c CRON[234407]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:20:02 srv-fb54487c CRON[234407]: pam_unix(cron:session): session closed for user root
+Dec 14 22:20:41 srv-fb54487c sshd[234450]: Invalid user ubuntu from 203.0.113.226 port 55284
+Dec 14 22:20:41 srv-fb54487c sshd[234450]: Connection closed by invalid user ubuntu 203.0.113.226 port 55284 [preauth]
+Dec 14 22:25:01 srv-fb54487c CRON[234456]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:25:01 srv-fb54487c CRON[234456]: pam_unix(cron:session): session closed for user root
+Dec 14 22:28:15 srv-fb54487c sshd[234460]: Connection closed by authenticating user root 203.0.113.226 port 39660 [preauth]
+Dec 14 22:28:15 srv-fb54487c sshd[234462]: Connection closed by authenticating user root 203.0.113.226 port 39662 [preauth]
+Dec 14 22:30:01 srv-fb54487c CRON[234465]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:30:01 srv-fb54487c CRON[234465]: pam_unix(cron:session): session closed for user root
+Dec 14 22:35:01 srv-fb54487c CRON[234508]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:35:01 srv-fb54487c CRON[234508]: pam_unix(cron:session): session closed for user root
+Dec 14 22:40:01 srv-fb54487c CRON[234511]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:40:01 srv-fb54487c CRON[234511]: pam_unix(cron:session): session closed for user root
+Dec 14 22:43:11 srv-fb54487c sshd[234556]: Invalid user federica from 203.0.113.226 port 55774
+Dec 14 22:43:11 srv-fb54487c sshd[234556]: Connection closed by invalid user federica 203.0.113.226 port 55774 [preauth]
+Dec 14 22:45:01 srv-fb54487c CRON[234559]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:45:01 srv-fb54487c CRON[234559]: pam_unix(cron:session): session closed for user root
+Dec 14 22:50:01 srv-fb54487c CRON[234595]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:50:01 srv-fb54487c CRON[234595]: pam_unix(cron:session): session closed for user root
+Dec 14 22:55:01 srv-fb54487c CRON[234645]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 22:55:01 srv-fb54487c CRON[234645]: pam_unix(cron:session): session closed for user root
+Dec 14 22:57:52 srv-fb54487c sshd[234649]: Connection closed by authenticating user root 203.0.113.226 port 41804 [preauth]
+Dec 14 22:57:52 srv-fb54487c sshd[234651]: Connection closed by authenticating user root 203.0.113.226 port 41806 [preauth]
+Dec 14 23:00:01 srv-fb54487c CRON[234655]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:00:01 srv-fb54487c CRON[234655]: pam_unix(cron:session): session closed for user root
+Dec 14 23:05:01 srv-fb54487c CRON[234699]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:05:01 srv-fb54487c CRON[234699]: pam_unix(cron:session): session closed for user root
+Dec 14 23:05:08 srv-fb54487c sshd[234702]: Invalid user mc2 from 203.0.113.226 port 40268
+Dec 14 23:05:08 srv-fb54487c sshd[234702]: Connection closed by invalid user mc2 203.0.113.226 port 40268 [preauth]
+Dec 14 23:10:01 srv-fb54487c CRON[234704]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:10:01 srv-fb54487c CRON[234704]: pam_unix(cron:session): session closed for user root
+Dec 14 23:12:19 srv-fb54487c sshd[234754]: Invalid user vps from 203.0.113.226 port 54834
+Dec 14 23:12:19 srv-fb54487c sshd[234754]: Connection closed by invalid user vps 203.0.113.226 port 54834 [preauth]
+Dec 14 23:15:01 srv-fb54487c CRON[234757]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:15:01 srv-fb54487c CRON[234757]: pam_unix(cron:session): session closed for user root
+Dec 14 23:16:17 srv-fb54487c sshd[234782]: error: kex_exchange_identification: banner line contains invalid characters
+Dec 14 23:16:17 srv-fb54487c sshd[234782]: banner exchange: Connection from 203.0.113.253 port 40330: invalid format
+Dec 14 23:16:18 srv-fb54487c sshd[234783]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Dec 14 23:16:18 srv-fb54487c sshd[234783]: banner exchange: Connection from 203.0.113.253 port 40346: invalid format
+Dec 14 23:16:18 srv-fb54487c sshd[234784]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/2"
+Dec 14 23:16:18 srv-fb54487c sshd[234784]: banner exchange: Connection from 203.0.113.253 port 40366: invalid format
+Dec 14 23:16:18 srv-fb54487c sshd[234785]: error: kex_exchange_identification: banner line contains invalid characters
+Dec 14 23:16:18 srv-fb54487c sshd[234785]: banner exchange: Connection from 203.0.113.253 port 40388: invalid format
+Dec 14 23:16:18 srv-fb54487c sshd[234786]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/1.1"
+Dec 14 23:16:18 srv-fb54487c sshd[234786]: banner exchange: Connection from 203.0.113.253 port 40408: invalid format
+Dec 14 23:16:18 srv-fb54487c sshd[234787]: error: kex_exchange_identification: client sent invalid protocol identifier "GET / HTTP/2"
+Dec 14 23:16:18 srv-fb54487c sshd[234787]: banner exchange: Connection from 203.0.113.253 port 40422: invalid format
+Dec 14 23:17:01 srv-fb54487c CRON[234788]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:17:01 srv-fb54487c CRON[234788]: pam_unix(cron:session): session closed for user root
+Dec 14 23:20:01 srv-fb54487c CRON[234793]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:20:02 srv-fb54487c CRON[234793]: pam_unix(cron:session): session closed for user root
+Dec 14 23:23:37 srv-fb54487c sshd[234841]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 23:23:37 srv-fb54487c sshd[234841]: Connection closed by 192.0.2.177 port 55432
+Dec 14 23:25:01 srv-fb54487c CRON[234842]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:25:01 srv-fb54487c CRON[234842]: pam_unix(cron:session): session closed for user root
+Dec 14 23:26:16 srv-fb54487c sshd[234846]: Connection closed by authenticating user root 203.0.113.226 port 33492 [preauth]
+Dec 14 23:30:01 srv-fb54487c CRON[234848]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:30:01 srv-fb54487c CRON[234848]: pam_unix(cron:session): session closed for user root
+Dec 14 23:33:21 srv-fb54487c sshd[234905]: Connection closed by authenticating user root 203.0.113.226 port 60268 [preauth]
+Dec 14 23:33:21 srv-fb54487c sshd[234907]: Connection closed by authenticating user root 203.0.113.226 port 60282 [preauth]
+Dec 14 23:35:01 srv-fb54487c CRON[234909]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:35:01 srv-fb54487c CRON[234909]: pam_unix(cron:session): session closed for user root
+Dec 14 23:40:01 srv-fb54487c CRON[234915]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:40:01 srv-fb54487c CRON[234915]: pam_unix(cron:session): session closed for user root
+Dec 14 23:45:01 srv-fb54487c CRON[234959]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:45:01 srv-fb54487c CRON[234959]: pam_unix(cron:session): session closed for user root
+Dec 14 23:47:20 srv-fb54487c sshd[234962]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 23:47:20 srv-fb54487c sshd[234962]: Connection reset by 203.0.113.125 port 52667
+Dec 14 23:47:50 srv-fb54487c sshd[234963]: error: kex_exchange_identification: Connection closed by remote host
+Dec 14 23:47:50 srv-fb54487c sshd[234963]: Connection closed by 192.0.2.7 port 36409
+Dec 14 23:50:01 srv-fb54487c CRON[234964]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:50:01 srv-fb54487c CRON[234964]: pam_unix(cron:session): session closed for user root
+Dec 14 23:50:17 srv-fb54487c sshd[235006]: Unable to negotiate with 203.0.113.220 port 32849: no matching host key type found. Their offer: ssh-rsa,ssh-dss [preauth]
+Dec 14 23:55:01 srv-fb54487c CRON[235011]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:55:01 srv-fb54487c CRON[235011]: pam_unix(cron:session): session closed for user root
+Dec 14 23:55:07 srv-fb54487c sshd[235014]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 14 23:55:07 srv-fb54487c sshd[235014]: Connection reset by 192.0.2.80 port 40570
+Dec 14 23:59:01 srv-fb54487c CRON[235015]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 14 23:59:01 srv-fb54487c CRON[235015]: pam_unix(cron:session): session closed for user root
