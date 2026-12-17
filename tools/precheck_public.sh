@@ -59,7 +59,7 @@ echo "--- 兜底：任何非允许段落的公网 IP ---"
 # 每一段都必须落在 0-255 内。用 [0-9]{1,3} 会把 Chrome/17.0.963.56
 # 这类老版本号当成 IP 报出来——假警报多了，真警报就没人看了。
 OCT='(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])'
-LEAK=$(grep -rhoE "($OCT\.){3}$OCT" "${TARGETS[@]}" 2>/dev/null \
+LEAK=$(grep -rhoE "\b($OCT\.){3}$OCT\b" "${TARGETS[@]}" 2>/dev/null \
        | grep -vE "$ALLOWED" | grep -vE '^[0-9]{1,3}\.0\.0\.0$' | sort -u)
 if [ -n "$LEAK" ]; then
   echo "  ✗ 发现未脱敏的公网 IP："
